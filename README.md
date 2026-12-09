@@ -8,7 +8,7 @@ trainable parameters, and GRPO is part of the training. Training uses the 1,800 
 `train.csv` only. Validation is used for evaluation and model selection, and the test set is never
 used for training or selection. At inference the model writes one greedy completion of at most
 128 new tokens from a fixed prompt. A fixed parser reads the answer from the last line,
-`FINAL: <integer>`. The report is in [`report/report.pdf`](report/report.pdf).
+`FINAL: <integer>`.
 
 ## Final model and results
 
@@ -26,7 +26,7 @@ used for training or selection. At inference the model writes one greedy complet
 ## 1. Predict with the final adapter (no training)
 
 ```bash
-git clone https://github.com/SEUhajimi/dplearning-proj2.git && cd dplearning-proj2
+git clone https://github.com/SEUhajimi/dl-proj2.git && cd dl-proj2
 pip install -r requirements.txt          # plus a CUDA build of PyTorch
 # competition CSVs into data/ (Kaggle API token needed)
 kaggle competitions download -c nyu-dl-f26-project-2 -p data && unzip -o data/nyu-dl-f26-project-2.zip -d data
@@ -70,8 +70,8 @@ so a re-run matches the stored numbers only up to a question or two.
 | [`predict.py`](predict.py) | the exact inference used for the submission |
 | [`e0_base_eval.py`](e0_base_eval.py) | the frozen base model on the validation set with each template |
 | [`run_job.py`](run_job.py), [`run.sh`](run.sh) | run one experiment with JSON config overrides: `./run.sh <name> <script> '<json>'` |
-| [`scripts/experiments/`](scripts/experiments/) | the queue scripts that ran the experiments of the report, as they were run on the server |
-| [`tools/`](tools/) | `collect_results.py` (table of all runs) and `make_figures.py` (report figures), both from `results/` without a GPU |
+| [`scripts/experiments/`](scripts/experiments/) | the queue scripts that ran all experiments, as they were run on the server |
+| [`tools/`](tools/) | `collect_results.py` (table of all runs) and `make_figures.py` (figures), both from `results/` without a GPU |
 
 ## 4. Results of all runs
 
@@ -86,7 +86,7 @@ To regenerate the table and the figures:
 
 ```bash
 python tools/collect_results.py results results
-python tools/make_figures.py results report/figures
+python tools/make_figures.py results figures
 ```
 
 ## Repository layout
@@ -96,4 +96,3 @@ python tools/make_figures.py results report/figures
 | `final_adapter/` | the submitted LoRA adapter (`adapter_config.json`, `adapter_model.safetensors`) |
 | `submission/` | `submission.csv` and the raw validation and test completions of the final model |
 | `results/` | logs of all runs, `runs.md`, `runs.csv` |
-| `report/` | `report.tex`, `refs.bib`, figures, AAAI-21 style files, `report.pdf` |

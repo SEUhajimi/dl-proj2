@@ -1,0 +1,8 @@
+# torch comes from the server's CUDA image (tested with torch 2.8.0+cu128); it is not listed so pip keeps the CUDA build
+transformers==5.26.0
+peft==0.22.0
+accelerate
+safetensors
+numpy
+matplotlib
+kaggle

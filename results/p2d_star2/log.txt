@@ -1,0 +1,40 @@
+SFT CONFIG: {"template": "D", "samples_per_q": 16, "sample_temperature": 0.7, "sample_max_tokens": 128, "gen_batch": 96, "keep_per_q": 2, "prefer_steps": true, "rank": "canonical", "sample_adapter": "/root/autodl-tmp/p2/runs/p2c_sftD_detail/adapter_sft", "lora_r": 8, "lora_alpha": 16, "lora_targets": ["q_proj", "v_proj"], "lr": 0.0002, "epochs": 2, "batch_size": 8, "warmup_steps": 10, "limit_q": null, "seed": 0}
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  13%|█▎        | 39/290 [00:00<00:00, 382.14it/s]Loading weights:  27%|██▋       | 78/290 [00:00<00:00, 250.33it/s]Loading weights:  37%|███▋      | 106/290 [00:00<00:00, 257.92it/s]Loading weights:  46%|████▌     | 134/290 [00:00<00:00, 264.75it/s]Loading weights:  56%|█████▌    | 162/290 [00:00<00:00, 205.50it/s]Loading weights:  67%|██████▋   | 193/290 [00:00<00:00, 232.27it/s]Loading weights:  76%|███████▌  | 219/290 [00:00<00:00, 238.19it/s]Loading weights:  87%|████████▋ | 251/290 [00:01<00:00, 260.20it/s]Loading weights: 100%|██████████| 290/290 [00:01<00:00, 263.89it/s]
+sampling with adapter /root/autodl-tmp/p2/runs/p2c_sftD_detail/adapter_sft
+  sampled 6/1800  kept 12  (4s)
+  sampled 156/1800  kept 285  (60s)
+  sampled 306/1800  kept 554  (117s)
+  sampled 456/1800  kept 822  (175s)
+  sampled 606/1800  kept 1072  (242s)
+  sampled 756/1800  kept 1334  (299s)
+  sampled 906/1800  kept 1596  (354s)
+  sampled 1056/1800  kept 1855  (412s)
+  sampled 1206/1800  kept 2126  (468s)
+  sampled 1356/1800  kept 2384  (529s)
+  sampled 1506/1800  kept 2649  (585s)
+  sampled 1656/1800  kept 2914  (639s)
+rejection sampling: 3173 examples, coverage (≥1 correct) {"easy": 1.0, "medium": 1.0, "hard": 0.9883333333333333}, 703s
+   [easy] 66 - 41  ->  66 - 41 = 25 ⏎ FINAL: 25
+   [easy] 66 - 41  ->  FINAL: 25
+   [medium] 54 + 5 * 9  ->  54 + 5 * 9 = 54 + (5 * 9) = 54 + 45 = 99 ⏎ FINAL: 99
+   [medium] 54 + 5 * 9  ->  54 + 5 * 9 = 54 + 45 = 99 ⏎ FINAL: 99
+   [hard] 33 * 50 - 83  ->  33 * 50 - 83 = 1650 - 83 = 1567 ⏎ FINAL: 1567
+   [hard] 33 * 50 - 83  ->  33 * 50 = 1650 ⏎ 1650 - 83 = 1567 ⏎ FINAL: 1567
+SFT trainable params: 540,672
+  sft step 1/794 loss 0.1566
+  sft step 50/794 loss 0.0421
+  sft step 100/794 loss 0.0801
+  sft step 150/794 loss 0.0433
+  sft step 200/794 loss 0.0488
+  sft step 250/794 loss 0.0786
+  sft step 300/794 loss 0.0420
+  sft step 350/794 loss 0.0541
+  sft step 400/794 loss 0.0323
+  sft step 450/794 loss 0.0434
+  sft step 500/794 loss 0.0444
+  sft step 550/794 loss 0.0972
+  sft step 600/794 loss 0.0446
+  sft step 650/794 loss 0.0296
+  sft step 700/794 loss 0.0776
+  sft step 750/794 loss 0.0671
+[SFT-only] template=D  overall=0.977  easy=1.000  medium=0.970  hard=0.960  format=1.000  (8.2s)

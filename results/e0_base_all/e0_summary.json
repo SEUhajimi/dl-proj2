@@ -1,0 +1,65 @@
+{
+ "A": {
+  "template": "A",
+  "overall": 0.47333333333333333,
+  "format": 0.9366666666666666,
+  "seconds": 4.2,
+  "easy": 0.96,
+  "medium": 0.44,
+  "hard": 0.02
+ },
+ "B": {
+  "template": "B",
+  "overall": 0.01,
+  "format": 0.01,
+  "seconds": 3.2,
+  "easy": 0.0,
+  "medium": 0.0,
+  "hard": 0.03
+ },
+ "C": {
+  "template": "C",
+  "overall": 0.39,
+  "format": 0.6766666666666666,
+  "seconds": 3.3,
+  "easy": 0.65,
+  "medium": 0.28,
+  "hard": 0.24
+ },
+ "D": {
+  "template": "D",
+  "overall": 0.19666666666666666,
+  "format": 0.72,
+  "seconds": 5.4,
+  "easy": 0.27,
+  "medium": 0.24,
+  "hard": 0.08
+ },
+ "E": {
+  "template": "E",
+  "overall": 0.013333333333333334,
+  "format": 0.84,
+  "seconds": 7.1,
+  "easy": 0.01,
+  "medium": 0.03,
+  "hard": 0.0
+ },
+ "F": {
+  "template": "F",
+  "overall": 0.05333333333333334,
+  "format": 0.8533333333333334,
+  "seconds": 8.0,
+  "easy": 0.01,
+  "medium": 0.05,
+  "hard": 0.1
+ },
+ "G": {
+  "template": "G",
+  "overall": 0.006666666666666667,
+  "format": 0.9766666666666667,
+  "seconds": 4.2,
+  "easy": 0.01,
+  "medium": 0.01,
+  "hard": 0.0
+ }
+}

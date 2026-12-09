@@ -1,0 +1,29 @@
+SFT CONFIG: {"template": "F", "samples_per_q": 16, "sample_temperature": 0.7, "sample_max_tokens": 128, "gen_batch": 96, "keep_per_q": 2, "prefer_steps": true, "rank": "canonical", "sft_data": null, "sample_adapter": null, "lora_r": 1, "lora_alpha": 2, "lora_targets": ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"], "lr": 0.0002, "epochs": 2, "batch_size": 8, "warmup_steps": 10, "limit_q": null, "seed": 0}
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  16%|█▌        | 45/290 [00:00<00:00, 256.81it/s]Loading weights:  24%|██▍       | 71/290 [00:00<00:00, 247.51it/s]Loading weights:  33%|███▎      | 96/290 [00:00<00:00, 243.38it/s]Loading weights:  42%|████▏     | 121/290 [00:00<00:00, 182.11it/s]Loading weights:  49%|████▊     | 141/290 [00:00<00:00, 184.26it/s]Loading weights:  56%|█████▌    | 161/290 [00:00<00:00, 152.95it/s]Loading weights:  61%|██████▏   | 178/290 [00:00<00:00, 156.00it/s]Loading weights:  67%|██████▋   | 195/290 [00:01<00:00, 128.86it/s]Loading weights:  74%|███████▍  | 214/290 [00:01<00:00, 141.60it/s]Loading weights:  84%|████████▍ | 244/290 [00:01<00:00, 180.09it/s]Loading weights:  93%|█████████▎| 270/290 [00:01<00:00, 200.45it/s]Loading weights: 100%|██████████| 290/290 [00:01<00:00, 192.01it/s]
+  sampled 6/1800  kept 4  (3s)
+  sampled 156/1800  kept 104  (65s)
+  sampled 306/1800  kept 195  (130s)
+  sampled 456/1800  kept 279  (200s)
+  sampled 606/1800  kept 375  (269s)
+  sampled 756/1800  kept 481  (338s)
+  sampled 906/1800  kept 587  (400s)
+  sampled 1056/1800  kept 674  (471s)
+  sampled 1206/1800  kept 763  (532s)
+  sampled 1356/1800  kept 852  (603s)
+  sampled 1506/1800  kept 940  (667s)
+  sampled 1656/1800  kept 1035  (730s)
+rejection sampling: 1116 examples, coverage (≥1 correct) {"easy": 0.395, "medium": 0.5316666666666666, "hard": 0.535}, 800s
+   [easy] 40 - 36  ->  FINAL: 4
+   [easy] 85 - 22  ->  85 - 22 = 63 ⏎ FINAL: 63
+   [medium] 54 + 5 * 9  ->  54 + 5 * 9 = 54 + 45 = 99 ⏎ FINAL: 99
+   [medium] 13 + 7 * 8  ->  FINAL: 69
+   [hard] 76 * 92 - 36  ->  FINAL: 6956
+   [hard] 76 * 92 - 36  ->  76 * 92 = 6840 + 152 = 6992 ⏎ 6992 - 36 = 6956 ⏎ FINAL: 6956
+SFT trainable params: 549,888
+  sft step 1/280 loss 0.1621
+  sft step 50/280 loss 0.0773
+  sft step 100/280 loss 0.0461
+  sft step 150/280 loss 0.0352
+  sft step 200/280 loss 0.0337
+  sft step 250/280 loss 0.0366
+[SFT-only] template=F  overall=0.910  easy=0.990  medium=0.980  hard=0.760  format=1.000  (15.4s)

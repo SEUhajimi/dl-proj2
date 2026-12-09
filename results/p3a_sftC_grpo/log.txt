@@ -1,0 +1,39 @@
+CONFIG: {"run_name": "p3a_sftC_grpo", "template": "C", "lora_r": 8, "lora_alpha": 16, "lora_targets": ["q_proj", "v_proj"], "lora_dropout": 0.0, "init_adapter": "/root/autodl-tmp/p2/runs/p2a_sftC/adapter_sft", "group_size": 4, "prompts_per_step": 8, "max_completion_tokens": 64, "temperature": 1.0, "beta": 0.04, "lr": 5e-05, "weight_decay": 0.0, "warmup_steps": 10, "grad_clip": 1.0, "epochs": 1, "reward": "starter", "difficulty_weights": null, "micro_batch": 8, "eval_every": 75, "max_steps": null, "seed": 0}
+device: NVIDIA GeForce RTX 4090 D torch.bfloat16
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  16%|█▌        | 47/290 [00:00<00:00, 464.31it/s]Loading weights:  32%|███▏      | 94/290 [00:00<00:00, 218.26it/s]Loading weights:  42%|████▏     | 123/290 [00:00<00:00, 186.80it/s]Loading weights:  53%|█████▎    | 154/290 [00:00<00:00, 214.75it/s]Loading weights:  62%|██████▏   | 180/290 [00:00<00:00, 223.18it/s]Loading weights:  71%|███████   | 206/290 [00:00<00:00, 229.89it/s]Loading weights:  80%|███████▉  | 231/290 [00:01<00:00, 190.34it/s]Loading weights:  87%|████████▋ | 253/290 [00:01<00:00, 195.56it/s]Loading weights:  95%|█████████▍| 275/290 [00:01<00:00, 197.79it/s]Loading weights: 100%|██████████| 290/290 [00:01<00:00, 219.93it/s]
+trainable params: 540,672
+[val step 0] template=C  overall=0.930  easy=0.980  medium=0.950  hard=0.860  format=1.000  (5.8s)
+step 1/225 reward 0.719 acc 0.688 kl 0.0000 len 20.7 trunc 0.00 zero-adv 0.38 (2s)
+step 10/225 reward 0.972 acc 0.969 kl 0.0015 len 17.0 trunc 0.00 zero-adv 0.88 (20s)
+step 20/225 reward 0.972 acc 0.969 kl 0.0355 len 19.1 trunc 0.00 zero-adv 0.88 (42s)
+step 30/225 reward 0.916 acc 0.906 kl 0.0032 len 23.2 trunc 0.00 zero-adv 0.88 (68s)
+step 40/225 reward 0.972 acc 0.969 kl 0.0095 len 15.8 trunc 0.00 zero-adv 0.88 (93s)
+step 50/225 reward 1.000 acc 1.000 kl 0.0036 len 19.4 trunc 0.00 zero-adv 1.00 (116s)
+step 60/225 reward 1.000 acc 1.000 kl 0.0004 len 11.1 trunc 0.00 zero-adv 1.00 (139s)
+step 70/225 reward 1.000 acc 1.000 kl 0.0002 len 18.0 trunc 0.00 zero-adv 1.00 (163s)
+[val step 75] template=C  overall=0.940  easy=0.980  medium=0.970  hard=0.870  format=1.000  (4.7s)
+  new best val 0.940 at step 75
+step 80/225 reward 0.859 acc 0.844 kl 0.0015 len 22.8 trunc 0.00 zero-adv 0.88 (191s)
+step 90/225 reward 1.000 acc 1.000 kl 0.0034 len 15.8 trunc 0.00 zero-adv 1.00 (215s)
+step 100/225 reward 0.719 acc 0.688 kl 0.0088 len 28.4 trunc 0.00 zero-adv 0.75 (241s)
+step 110/225 reward 0.859 acc 0.844 kl 0.0055 len 27.2 trunc 0.00 zero-adv 0.88 (268s)
+step 120/225 reward 0.916 acc 0.906 kl 0.0019 len 22.0 trunc 0.00 zero-adv 0.75 (292s)
+step 130/225 reward 1.000 acc 1.000 kl 0.0003 len 21.1 trunc 0.00 zero-adv 1.00 (315s)
+step 140/225 reward 0.972 acc 0.969 kl 0.0069 len 13.0 trunc 0.00 zero-adv 0.88 (336s)
+step 150/225 reward 1.000 acc 1.000 kl 0.0002 len 11.1 trunc 0.00 zero-adv 1.00 (358s)
+[val step 150] template=C  overall=0.950  easy=0.990  medium=0.990  hard=0.870  format=1.000  (5.2s)
+  new best val 0.950 at step 150
+step 160/225 reward 0.859 acc 0.844 kl 0.0070 len 18.6 trunc 0.00 zero-adv 0.62 (385s)
+step 170/225 reward 0.803 acc 0.781 kl 0.0028 len 23.0 trunc 0.00 zero-adv 0.62 (407s)
+step 180/225 reward 0.972 acc 0.969 kl 0.0023 len 25.8 trunc 0.00 zero-adv 0.88 (431s)
+step 190/225 reward 0.916 acc 0.906 kl 0.0009 len 16.6 trunc 0.00 zero-adv 0.88 (454s)
+step 200/225 reward 0.916 acc 0.906 kl 0.0026 len 19.8 trunc 0.00 zero-adv 0.75 (478s)
+step 210/225 reward 0.887 acc 0.875 kl 0.0009 len 16.7 trunc 0.00 zero-adv 1.00 (503s)
+step 220/225 reward 0.831 acc 0.812 kl 0.0032 len 17.0 trunc 0.00 zero-adv 0.88 (528s)
+[val step 225] template=C  overall=0.947  easy=1.000  medium=0.970  hard=0.870  format=1.000  (5.1s)
+training time: 539s
+   ✗ [medium] 79 * 9 = 711 | pred=671 | FINAL: 671
+   ✗ [medium] 38 * 8 = 304 | pred=280 | FINAL: 280
+   ✗ [hard] 39 * 64 - 29 = 2467 | pred=2547 | 39 * 64 = 2576 ⏎ 2576 - 29 = 2547 ⏎ FINAL: 2547
+   ✗ [hard] 63 * 73 - 16 = 4583 | pred=4523 | 63 * 73 = 4539 ⏎ 4539 - 16 = 4523 ⏎ FINAL: 4523
+DONE

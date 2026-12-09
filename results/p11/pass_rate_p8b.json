@@ -1,0 +1,9002 @@
+[
+{
+"expression": "33 * 50 - 83",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "54 + 5 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "66 - 41",
+"difficulty": "easy",
+"pass_rate": 0.9375
+},
+{
+"expression": "69 + 92",
+"difficulty": "easy",
+"pass_rate": 0.9375
+},
+{
+"expression": "40 - 36",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "76 * 92 - 36",
+"difficulty": "hard",
+"pass_rate": 0.875
+},
+{
+"expression": "81 - 80",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "47 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "16 + 37",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "36 + 88",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "85 - 22",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "50 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "19 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "23 + 82",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "13 + 7 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(59 - 58) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "32 + 56",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "99 - 98",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(86 - 79) * 3",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(36 - 17) * 4",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "20 + 3 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "43 + 76",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(92 - 78) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "15 * 66 - 81",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "89 - 85",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "13 + 77",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(45 - 13) * 7",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "56 - 33",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "30 + 48",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(64 - 36) * 3",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(90 - 27) * 9",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "91 - 83",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "84 * 7",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "43 * 73 - 39",
+"difficulty": "hard",
+"pass_rate": 0.0625
+},
+{
+"expression": "84 + 3 * 3",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "72 + 80",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "11 * 41 - 50",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "65 + 5 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "11 + 3 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "34 + 76",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(50 - 46) * 8",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "96 - 80",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "15 + 28",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(63 - 13) * 7",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "17 + 51",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "55 - 38",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(87 - 78) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "14 * 19 - 79",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "43 + 2 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "49 + 2 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "19 + 5 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "47 + 59",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "16 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "11 * 89 - 65",
+"difficulty": "hard",
+"pass_rate": 0.875
+},
+{
+"expression": "43 + 83",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "26 * 86 - 32",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "51 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "44 * 4",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "19 + 4 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "95 + 97",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(70 - 48) * 4",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "16 + 6 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(91 - 74) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "97 + 5 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "83 - 50",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "65 - 52",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "45 + 48",
+"difficulty": "easy",
+"pass_rate": 0.9375
+},
+{
+"expression": "32 + 42",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "40 - 15",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "15 + 24",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "40 + 5 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "99 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(90 - 58) * 8",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "34 - 24",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "66 + 2 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "49 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "96 - 85",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "20 + 27",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "60 + 4 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "44 - 41",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "43 + 5 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(18 - 17) * 7",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(62 - 17) * 8",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "11 + 81",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "24 * 60 - 91",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(28 - 22) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "44 * 66 - 77",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "68 - 17",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "32 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "34 + 4 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "82 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "32 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "28 + 36",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "48 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "38 - 19",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "96 + 2 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "86 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "38 + 3 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "85 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "16 + 66",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "83 + 94",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "24 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "57 - 28",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "97 + 3 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(40 - 10) * 7",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "23 + 96",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "88 + 2 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "86 - 71",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "52 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "95 + 3 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "56 - 17",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(75 - 21) * 9",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "34 * 73 - 22",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "74 + 93",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "21 * 27 - 73",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(70 - 45) * 9",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "72 + 91",
+"difficulty": "easy",
+"pass_rate": 0.9375
+},
+{
+"expression": "(91 - 37) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "11 * 44 - 92",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "(80 - 62) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "44 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "18 + 61",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "56 + 98",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "82 + 5 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "51 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "25 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "85 - 14",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "29 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "75 + 5 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "40 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "55 * 60 - 58",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "24 * 83 - 14",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "61 + 2 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(69 - 44) * 9",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "68 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "66 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "82 - 66",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "48 + 6 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "98 - 34",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "39 * 8",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "29 + 3 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(51 - 38) * 9",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "59 * 63 - 54",
+"difficulty": "hard",
+"pass_rate": 0.875
+},
+{
+"expression": "55 - 22",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "41 + 87",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "75 + 2 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "17 * 73 - 73",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "85 * 85 - 63",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "16 + 96",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "94 - 14",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "42 + 42",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "84 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "39 + 91",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "68 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(74 - 21) * 4",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "88 + 96",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "53 + 2 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(95 - 58) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "60 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "31 + 61",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "76 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "28 * 90 - 50",
+"difficulty": "hard",
+"pass_rate": 0.8125
+},
+{
+"expression": "(50 - 43) * 4",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "95 - 41",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "53 + 77",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "64 - 34",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "51 + 7 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "94 - 37",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "53 - 10",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "69 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "96 - 54",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "67 - 67",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "98 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(33 - 25) * 4",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "36 + 98",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "40 * 80 - 22",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "31 * 60 - 33",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "30 * 96 - 79",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "22 * 6",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "16 * 64 - 38",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "23 * 9",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "36 * 53 - 69",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "17 + 66",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "46 - 23",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "36 + 59",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "46 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "41 - 36",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "30 + 7 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "16 + 22",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "94 - 51",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "29 + 59",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(42 - 31) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "13 + 56",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "23 + 26",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(76 - 28) * 8",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "66 + 4 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "86 - 24",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "15 * 72 - 74",
+"difficulty": "hard",
+"pass_rate": 0.875
+},
+{
+"expression": "17 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "78 + 5 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "32 * 95 - 53",
+"difficulty": "hard",
+"pass_rate": 0.5625
+},
+{
+"expression": "75 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(70 - 21) * 3",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(45 - 24) * 3",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "49 * 66 - 88",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "15 * 43 - 20",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "15 + 90",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "55 * 88 - 93",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "99 - 80",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "85 - 77",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "94 + 2 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "52 * 94 - 95",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "90 - 64",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "85 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "15 + 47",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "43 + 51",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "49 + 3 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "82 + 5 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(37 - 12) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "21 * 34 - 67",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "88 + 6 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(55 - 16) * 3",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "75 - 54",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "56 * 5",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "68 * 78 - 82",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(60 - 60) * 9",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "85 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "29 * 48 - 53",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(34 - 11) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "91 + 3 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(82 - 73) * 9",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "93 - 21",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "63 * 71 - 56",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "77 * 86 - 61",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "60 * 87 - 51",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "66 * 9",
+"difficulty": "medium",
+"pass_rate": 0.875
+},
+{
+"expression": "55 + 63",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "94 - 35",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "27 * 41 - 98",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "16 * 39 - 31",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "90 - 74",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "25 * 66 - 87",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "76 + 2 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "69 + 3 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(64 - 63) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "81 - 58",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "68 - 40",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "46 + 66",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "34 + 69",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "16 + 99",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "38 + 8 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "34 - 32",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "21 + 62",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "26 * 47 - 30",
+"difficulty": "hard",
+"pass_rate": 0.8125
+},
+{
+"expression": "42 + 90",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "74 + 4 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "17 + 85",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "18 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "96 + 3 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "61 - 42",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "88 - 29",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(86 - 70) * 7",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "34 * 60 - 28",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "67 - 35",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "80 - 59",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(89 - 48) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "19 - 16",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "25 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(68 - 26) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "21 + 95",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "59 * 62 - 12",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "47 + 55",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "81 - 20",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "78 * 81 - 49",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "16 + 2 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "56 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "15 * 25 - 43",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "14 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "37 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "47 - 28",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "75 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(97 - 18) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "69 + 2 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "44 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "19 + 2 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "15 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "38 * 88 - 89",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "85 - 33",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "94 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "42 - 36",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "57 - 26",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "58 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "55 - 31",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "15 + 96",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "36 + 44",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "38 + 43",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "92 + 3 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "74 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "84 - 52",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "76 * 95 - 73",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "28 * 48 - 99",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "34 - 13",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "45 * 65 - 57",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "26 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(80 - 29) * 9",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(74 - 12) * 7",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "83 + 7 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "64 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "69 - 63",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(58 - 16) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "48 + 76",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "82 + 3 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "76 + 4 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "58 * 89 - 53",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "49 - 29",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "72 - 41",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "25 * 77 - 25",
+"difficulty": "hard",
+"pass_rate": 0.0
+},
+{
+"expression": "33 + 3 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "46 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "36 * 50 - 41",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "58 + 89",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "58 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "47 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "21 + 2 * 7",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "13 * 80 - 75",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "97 - 63",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "61 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "98 - 55",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "42 * 73 - 50",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "64 + 2 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "73 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "85 + 6 * 7",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "12 + 23",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(73 - 64) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(54 - 44) * 3",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(84 - 76) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(77 - 30) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "22 * 31 - 87",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "57 + 7 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "13 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "58 - 39",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "59 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(87 - 56) * 8",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "93 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "50 + 4 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "14 + 70",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "54 + 55",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "10 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "21 + 30",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "94 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "81 - 76",
+"difficulty": "easy",
+"pass_rate": 0.9375
+},
+{
+"expression": "45 * 82 - 70",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "77 + 93",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "10 * 74 - 46",
+"difficulty": "hard",
+"pass_rate": 0.875
+},
+{
+"expression": "21 + 3 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "27 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "49 * 94 - 79",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "72 - 47",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "12 + 2 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(20 - 13) * 8",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "41 + 6 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "39 + 50",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "61 + 86",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "38 + 82",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "14 * 36 - 29",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "70 * 5",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "23 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "68 + 99",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "81 - 41",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "87 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "53 * 7",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "29 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "61 + 7 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "14 + 18",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "50 - 30",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(62 - 17) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "33 + 56",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "50 + 3 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "11 + 20",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(75 - 65) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "83 - 34",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "12 * 72 - 93",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "48 * 54 - 31",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(59 - 59) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "52 * 59 - 93",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "19 * 82 - 76",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "16 + 19",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "52 * 69 - 84",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "13 * 68 - 54",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "55 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "86 - 51",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "44 * 7",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "23 + 6 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "53 * 81 - 64",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "67 - 53",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "15 + 21",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "90 * 94 - 60",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "37 - 12",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "39 * 3",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "22 + 44",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "39 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "56 + 5 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "91 - 32",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "34 * 96 - 70",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "14 * 84 - 94",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "33 + 98",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "87 * 88 - 38",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "41 * 79 - 71",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "22 * 80 - 29",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "21 + 3 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "50 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "16 * 35 - 83",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(33 - 29) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "15 * 5",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "20 * 93 - 66",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "66 + 5 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "64 + 65",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "81 + 85",
+"difficulty": "easy",
+"pass_rate": 0.9375
+},
+{
+"expression": "56 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "51 + 56",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "60 - 35",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "26 + 68",
+"difficulty": "easy",
+"pass_rate": 0.9375
+},
+{
+"expression": "(69 - 28) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "99 - 12",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(96 - 89) * 7",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "68 + 88",
+"difficulty": "easy",
+"pass_rate": 0.9375
+},
+{
+"expression": "(45 - 21) * 7",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "55 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "70 + 2 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "47 - 33",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "96 - 94",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(70 - 23) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "60 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(72 - 26) * 7",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "91 - 59",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "29 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "31 + 98",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "98 + 4 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "21 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "49 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "25 * 3",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "95 + 7 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "91 + 8 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "47 - 23",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(65 - 39) * 8",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(98 - 61) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(87 - 54) * 8",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "25 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "55 * 69 - 28",
+"difficulty": "hard",
+"pass_rate": 0.375
+},
+{
+"expression": "89 + 90",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(46 - 27) * 8",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "53 * 99 - 45",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "64 + 8 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "30 * 82 - 83",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(77 - 63) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "45 + 51",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "66 - 11",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "23 + 3 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(58 - 37) * 4",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "59 + 4 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "35 + 86",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "49 * 89 - 50",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "93 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "48 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "87 + 6 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "28 - 23",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "50 + 6 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "38 + 2 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "22 * 98 - 32",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "27 - 11",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "27 + 5 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "91 - 27",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(98 - 77) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "32 * 66 - 70",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(72 - 72) * 3",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "34 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "51 + 86",
+"difficulty": "easy",
+"pass_rate": 0.9375
+},
+{
+"expression": "77 * 88 - 90",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(77 - 62) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(69 - 53) * 9",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(16 - 16) * 4",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "58 - 22",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "22 * 24 - 32",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "58 * 96 - 36",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "81 + 4 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "91 * 9",
+"difficulty": "medium",
+"pass_rate": 0.8125
+},
+{
+"expression": "72 - 35",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "37 + 75",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "12 + 19",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "20 + 73",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "12 * 29 - 73",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "80 - 65",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "20 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "90 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "59 + 5 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "57 + 63",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "99 - 33",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(50 - 44) * 7",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "98 - 29",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(66 - 43) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "94 - 86",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "61 + 4 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "16 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "51 + 84",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(98 - 69) * 8",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "67 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "73 + 5 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(77 - 52) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "49 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "38 - 14",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "12 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "22 + 33",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(39 - 23) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(94 - 44) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "67 - 14",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "77 + 3 * 9",
+"difficulty": "medium",
+"pass_rate": 0.875
+},
+{
+"expression": "14 + 21",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "68 - 56",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "98 * 3",
+"difficulty": "medium",
+"pass_rate": 0.875
+},
+{
+"expression": "(83 - 75) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "89 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "71 * 99 - 36",
+"difficulty": "hard",
+"pass_rate": 0.75
+},
+{
+"expression": "71 - 32",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "11 + 87",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "62 - 29",
+"difficulty": "easy",
+"pass_rate": 0.9375
+},
+{
+"expression": "43 + 5 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(87 - 32) * 4",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "19 * 39 - 88",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "44 * 86 - 89",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "93 - 53",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "73 * 78 - 70",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "12 + 34",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "29 - 22",
+"difficulty": "easy",
+"pass_rate": 0.9375
+},
+{
+"expression": "39 * 78 - 57",
+"difficulty": "hard",
+"pass_rate": 0.8125
+},
+{
+"expression": "(74 - 12) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "85 * 88 - 38",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "82 + 83",
+"difficulty": "easy",
+"pass_rate": 0.9375
+},
+{
+"expression": "86 + 87",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(71 - 60) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "28 * 51 - 31",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "27 - 22",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "45 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "15 + 32",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "21 + 6 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(69 - 44) * 7",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "91 - 21",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(23 - 21) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "66 - 13",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "95 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(98 - 95) * 8",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(99 - 28) * 4",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "70 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "22 + 54",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "97 - 19",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "10 + 5 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "59 + 5 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(61 - 57) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "22 + 27",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "34 * 79 - 47",
+"difficulty": "hard",
+"pass_rate": 0.875
+},
+{
+"expression": "(70 - 65) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "83 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(77 - 24) * 8",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(61 - 14) * 4",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "24 + 2 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "11 + 98",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "22 * 92 - 40",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "67 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "18 + 2 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "57 * 62 - 84",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "73 * 90 - 92",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "89 - 76",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "82 + 2 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "11 + 5 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "86 + 90",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(60 - 30) * 9",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "53 + 61",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(61 - 58) * 8",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "72 - 63",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(56 - 44) * 7",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "53 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "91 - 47",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "47 + 5 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "48 * 64 - 61",
+"difficulty": "hard",
+"pass_rate": 0.3125
+},
+{
+"expression": "(67 - 33) * 7",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "48 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "91 + 3 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "84 * 88 - 52",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "(33 - 21) * 8",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "24 + 4 * 6",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "96 + 8 * 9",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "(95 - 93) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "28 * 91 - 25",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "66 + 84",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "61 + 76",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "58 - 55",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "38 + 2 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "28 * 87 - 22",
+"difficulty": "hard",
+"pass_rate": 0.875
+},
+{
+"expression": "(91 - 42) * 7",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(18 - 15) * 9",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "55 + 74",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "57 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "99 + 2 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(61 - 39) * 8",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "58 * 61 - 93",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "82 - 63",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "62 - 59",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "19 + 3 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "79 - 19",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(14 - 11) * 9",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "58 * 84 - 23",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "55 + 88",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "47 * 55 - 32",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "55 * 98 - 31",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(59 - 30) * 7",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "(59 - 51) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(92 - 82) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "24 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "75 + 4 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "42 * 60 - 28",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(99 - 87) * 3",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "84 - 10",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(83 - 15) * 8",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "33 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "88 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "35 + 44",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "11 + 72",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "31 + 74",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "67 + 3 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "84 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "70 * 94 - 25",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "16 * 69 - 52",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "83 + 2 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "13 + 2 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(25 - 13) * 9",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "80 - 55",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "60 * 74 - 82",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "39 - 30",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "57 - 31",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "13 * 54 - 38",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "79 + 5 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "25 * 32 - 50",
+"difficulty": "hard",
+"pass_rate": 0.875
+},
+{
+"expression": "95 * 99 - 40",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "75 - 36",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "11 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "55 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "23 + 41",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(72 - 44) * 8",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "33 - 27",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(66 - 12) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(95 - 21) * 9",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "74 + 7 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "20 + 32",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(79 - 68) * 4",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "29 * 57 - 20",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "90 - 61",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "96 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(84 - 23) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "25 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "42 * 9",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "58 - 21",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "61 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "60 - 12",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "25 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "99 - 72",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "49 + 3 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "94 + 7 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "55 * 88 - 89",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "73 - 64",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "77 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "38 + 63",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(87 - 38) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "28 * 65 - 11",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "58 * 64 - 30",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "26 + 3 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "12 + 3 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "77 * 80 - 51",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(95 - 24) * 3",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(77 - 52) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "59 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(58 - 21) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(67 - 18) * 4",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "20 + 3 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "61 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(54 - 40) * 4",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "57 * 63 - 79",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(15 - 11) * 3",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "26 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(72 - 42) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "82 + 4 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "87 - 11",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(32 - 22) * 8",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "11 + 75",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(62 - 36) * 9",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "82 - 27",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(99 - 33) * 8",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "56 + 97",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "47 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "93 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "39 + 2 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "30 + 45",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(93 - 90) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(82 - 58) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "91 - 74",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "83 * 93 - 37",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "27 - 23",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "26 - 23",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "31 + 40",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "41 + 81",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "31 * 91 - 22",
+"difficulty": "hard",
+"pass_rate": 0.875
+},
+{
+"expression": "17 * 40 - 31",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(56 - 24) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "53 * 58 - 35",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "91 - 23",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "42 * 55 - 71",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "97 + 4 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "58 + 66",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "11 + 96",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "25 + 6 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "20 + 3 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(29 - 22) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "59 + 2 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "85 + 6 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(79 - 47) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "41 + 3 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "62 - 51",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "75 - 20",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "22 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "31 + 2 * 2",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "60 * 8",
+"difficulty": "medium",
+"pass_rate": 0.8125
+},
+{
+"expression": "(30 - 22) * 8",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "37 * 45 - 91",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "88 + 95",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "70 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "78 - 28",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "30 - 25",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "33 - 12",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "47 + 70",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "11 * 61 - 53",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "39 * 88 - 70",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "74 + 6 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "28 + 81",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "85 - 57",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "13 + 82",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "70 - 58",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "74 + 2 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "47 + 7 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "77 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "15 + 5 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "19 + 65",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "11 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "20 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(88 - 40) * 9",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(80 - 80) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "35 - 16",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "87 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "85 - 41",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "83 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "57 * 4",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "30 * 4",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "(25 - 11) * 7",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(27 - 22) * 8",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "67 + 5 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "89 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "89 - 18",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "39 + 45",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "19 + 97",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "11 + 8 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "89 + 4 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "61 + 5 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "37 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(21 - 13) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "61 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "62 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(89 - 65) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "35 - 33",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "69 - 16",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "12 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(99 - 49) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "45 + 66",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(95 - 28) * 7",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "12 * 48 - 43",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(96 - 15) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(96 - 67) * 3",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "25 + 91",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "98 - 45",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(96 - 40) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "23 + 38",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(94 - 48) * 3",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "64 * 6",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "72 * 72 - 89",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "59 + 63",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "17 * 47 - 59",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "39 + 59",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "65 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "20 + 93",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "18 + 3 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "80 + 2 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "47 * 71 - 33",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "24 + 4 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "20 + 22",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "44 + 4 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "23 * 44 - 58",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "28 + 40",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "51 + 5 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "60 + 2 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "48 + 4 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "20 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "79 + 4 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(88 - 27) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "55 + 92",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "76 * 96 - 89",
+"difficulty": "hard",
+"pass_rate": 0.875
+},
+{
+"expression": "(35 - 16) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "80 * 92 - 34",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "16 * 51 - 21",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "31 + 35",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "33 - 25",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "20 * 27 - 62",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "74 * 75 - 99",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "16 + 65",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "32 + 7 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "48 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "84 - 33",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "18 + 67",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "44 + 66",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "87 + 90",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "47 - 40",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "72 + 5 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "81 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "31 * 68 - 35",
+"difficulty": "hard",
+"pass_rate": 0.875
+},
+{
+"expression": "10 * 23 - 81",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "12 + 80",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "59 * 95 - 38",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(84 - 53) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "19 * 44 - 39",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "14 + 41",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "40 + 41",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "33 - 30",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "79 + 4 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(82 - 81) * 4",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "78 - 14",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "41 + 4 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "49 * 78 - 67",
+"difficulty": "hard",
+"pass_rate": 0.8125
+},
+{
+"expression": "(48 - 46) * 9",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(40 - 22) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "44 + 7 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "41 + 80",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "10 + 31",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "68 * 93 - 97",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "19 * 29 - 99",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "57 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "99 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "38 + 47",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "98 * 8",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "23 + 81",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "62 - 22",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "36 + 61",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "90 + 3 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "49 * 80 - 10",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "30 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "23 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "46 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "27 * 59 - 23",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "27 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "12 + 6 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "31 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "36 + 45",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(92 - 36) * 8",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "76 * 90 - 95",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "68 - 63",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(33 - 18) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "64 - 20",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "52 - 48",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "30 + 74",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(22 - 12) * 3",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(43 - 10) * 8",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "64 + 4 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(62 - 18) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "38 + 74",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "94 + 2 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(98 - 17) * 4",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "46 + 5 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "57 + 4 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "63 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "73 + 91",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "82 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(62 - 28) * 7",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "28 + 47",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "67 + 3 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "95 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "64 - 18",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "84 * 6",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "60 - 21",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "69 - 37",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "47 * 52 - 75",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "60 * 6",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "86 - 32",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "74 + 4 * 9",
+"difficulty": "medium",
+"pass_rate": 0.875
+},
+{
+"expression": "48 + 67",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "14 + 35",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(90 - 80) * 9",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "55 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "77 * 89 - 49",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(42 - 10) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(69 - 40) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "39 + 4 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "51 - 47",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "42 * 72 - 93",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "77 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(72 - 44) * 7",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "48 + 8 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "34 + 2 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "26 + 3 * 7",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "92 - 41",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(75 - 43) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "28 * 38 - 98",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(96 - 35) * 3",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "56 + 3 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "31 * 51 - 37",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "63 - 37",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(90 - 18) * 3",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(40 - 35) * 8",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "78 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "92 - 66",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "33 + 78",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "99 - 57",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "99 - 23",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "57 * 65 - 45",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "51 + 6 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "77 - 54",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "62 + 2 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "51 * 93 - 23",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "39 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "27 * 83 - 47",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "17 + 72",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "40 * 87 - 53",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "38 - 38",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "26 + 84",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "37 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "69 + 94",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(87 - 81) * 7",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(89 - 25) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "41 + 3 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "45 * 72 - 58",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "35 * 58 - 41",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "17 * 7",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "28 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(68 - 53) * 3",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "42 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "95 - 71",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "86 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "23 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "38 * 96 - 25",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(84 - 30) * 8",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "61 * 94 - 87",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "35 + 71",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "49 * 77 - 42",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "99 + 6 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "27 * 58 - 45",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(93 - 88) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "22 + 40",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "30 * 60 - 77",
+"difficulty": "hard",
+"pass_rate": 0.875
+},
+{
+"expression": "(95 - 45) * 3",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "90 - 29",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "95 + 2 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "47 - 10",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "24 * 38 - 79",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "63 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "40 * 67 - 89",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "23 * 45 - 87",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "89 - 74",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "52 * 96 - 72",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "29 - 19",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "21 + 2 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "23 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "80 * 88 - 65",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "89 * 94 - 85",
+"difficulty": "hard",
+"pass_rate": 0.875
+},
+{
+"expression": "79 * 93 - 55",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "(78 - 22) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "22 + 36",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "51 - 46",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "75 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "56 + 79",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "90 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "19 + 6 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "46 + 96",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "53 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "38 * 54 - 32",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "38 * 63 - 56",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "10 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "67 + 91",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "80 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "48 - 41",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "82 - 55",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "91 - 16",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(39 - 19) * 7",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "89 - 48",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(90 - 19) * 8",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "98 - 87",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(56 - 30) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "47 + 3 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "43 + 5 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "49 + 4 * 6",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "(96 - 83) * 9",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "28 + 3 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "10 + 98",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "85 + 2 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(35 - 17) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "87 - 86",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "20 + 74",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(77 - 16) * 7",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "34 * 67 - 76",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "29 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "46 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "63 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "56 + 5 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "21 * 26 - 10",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "43 + 2 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "38 * 61 - 60",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "24 + 69",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "95 + 3 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "57 + 3 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "22 + 31",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "94 * 6",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "52 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "88 - 86",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "27 + 44",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "19 + 48",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "98 + 3 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "30 + 5 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "33 - 31",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(96 - 41) * 9",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(72 - 51) * 7",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "16 - 12",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "24 * 44 - 97",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "38 + 67",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "60 + 2 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "35 - 24",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(69 - 45) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "93 * 99 - 24",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "84 + 4 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "56 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(97 - 75) * 7",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "33 + 7 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "41 + 7 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "76 * 5",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "33 + 51",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "28 + 64",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "89 - 25",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "85 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "19 * 28 - 51",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(90 - 51) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "50 + 2 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "57 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "68 + 5 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "87 - 76",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "31 * 70 - 74",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "50 - 42",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "49 - 22",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "47 * 76 - 36",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "39 + 4 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(27 - 18) * 4",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "18 + 33",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "47 + 49",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "59 + 3 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "35 * 39 - 19",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "63 - 16",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(70 - 33) * 3",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(28 - 20) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "66 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(25 - 12) * 8",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(99 - 26) * 4",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "98 * 99 - 58",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "26 + 3 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "51 - 10",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "26 + 71",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "97 - 90",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(87 - 67) * 7",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "31 + 2 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "35 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "14 * 60 - 31",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "51 - 34",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "13 * 69 - 46",
+"difficulty": "hard",
+"pass_rate": 0.5625
+},
+{
+"expression": "(43 - 14) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "15 + 98",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "53 + 95",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "83 - 29",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "69 + 2 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "17 * 54 - 71",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "13 + 14",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "54 + 82",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "12 + 84",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "28 * 52 - 36",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "62 + 3 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "76 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "18 + 51",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "66 + 2 * 7",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "29 + 4 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "88 + 2 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "81 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "71 - 16",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "63 + 4 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "37 + 59",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "98 * 5",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "72 + 6 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "13 + 45",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(59 - 15) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "19 + 53",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "45 + 78",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "88 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "29 + 5 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "44 - 34",
+"difficulty": "easy",
+"pass_rate": 0.9375
+},
+{
+"expression": "23 + 3 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "30 * 34 - 10",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "36 * 45 - 83",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "93 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "49 - 23",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "58 * 63 - 97",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "97 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "66 + 68",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "62 + 81",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "54 - 25",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "32 + 3 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "98 - 49",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(71 - 10) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "39 + 74",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "54 * 87 - 14",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "14 * 96 - 23",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "17 + 41",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "82 - 24",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(90 - 46) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "33 + 2 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "50 - 43",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "43 + 89",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "40 * 60 - 12",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "71 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "95 - 44",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "46 - 22",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "10 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(94 - 19) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "62 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "95 + 3 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "26 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "96 - 59",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "41 + 76",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "43 * 98 - 45",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "24 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "80 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "12 * 84 - 76",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "(78 - 36) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "58 * 83 - 94",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "75 - 63",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "67 + 99",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "66 - 37",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "72 - 10",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "95 - 50",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "74 - 16",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "17 - 14",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "91 + 2 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "13 * 28 - 94",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "67 + 94",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "79 + 5 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "57 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "27 + 4 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(13 - 12) * 3",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "83 - 46",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(87 - 32) * 3",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "77 + 2 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "56 + 60",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(78 - 64) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(72 - 25) * 9",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "12 - 12",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "26 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "19 + 77",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "99 + 3 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "49 - 36",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "69 * 99 - 29",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "20 - 13",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "54 + 69",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "30 - 14",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "80 - 58",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(15 - 11) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "46 + 57",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(38 - 37) * 4",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(87 - 25) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "20 * 7",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "78 + 2 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "65 + 4 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "43 + 6 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "75 + 4 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "28 + 2 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(12 - 12) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "91 - 77",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "98 + 3 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "62 - 19",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "37 + 4 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "49 + 59",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "42 + 93",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "19 + 50",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "16 + 28",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "55 * 70 - 85",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "47 * 79 - 19",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "70 * 78 - 90",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "69 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "77 * 93 - 56",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "14 + 71",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "56 - 25",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "56 - 24",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "97 - 46",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "45 * 6",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "74 * 2",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "16 * 69 - 87",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "84 * 93 - 88",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "41 + 59",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "62 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "51 + 2 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "78 - 72",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "60 + 2 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "35 + 2 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(83 - 42) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(43 - 19) * 9",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "71 + 7 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "40 + 88",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "84 + 3 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "91 + 6 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "54 + 6 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "37 + 39",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "70 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(93 - 13) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "68 - 43",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "37 * 89 - 81",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "63 + 5 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "10 * 53 - 37",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "81 - 46",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "27 * 4",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "(49 - 15) * 4",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "67 * 89 - 98",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "41 + 2 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "16 + 5 * 6",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "(90 - 75) * 9",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "99 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "43 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(44 - 20) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "81 - 55",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "64 + 76",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(77 - 17) * 9",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "96 + 5 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "21 + 6 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "63 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "51 * 69 - 78",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "76 + 88",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "18 + 86",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "79 + 4 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "38 * 5",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "57 + 4 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "91 - 68",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "62 + 3 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(97 - 56) * 9",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "13 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "91 - 50",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "59 + 81",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(53 - 48) * 4",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "58 + 2 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "69 * 89 - 90",
+"difficulty": "hard",
+"pass_rate": 0.75
+},
+{
+"expression": "30 * 57 - 86",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "30 + 6 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(34 - 17) * 7",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "50 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "51 * 56 - 81",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "80 + 4 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "41 * 73 - 89",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "16 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "49 * 79 - 95",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "15 * 51 - 36",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "66 - 51",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "79 + 99",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(97 - 64) * 8",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(67 - 39) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "68 - 45",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "49 * 92 - 88",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "44 + 92",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "14 * 9",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "33 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "46 + 75",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "61 * 69 - 94",
+"difficulty": "hard",
+"pass_rate": 0.875
+},
+{
+"expression": "82 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "14 * 62 - 62",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "50 * 7",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "52 - 40",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "37 * 64 - 31",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "28 * 57 - 51",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "36 + 70",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "10 + 5 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "66 - 57",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "45 * 88 - 41",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(83 - 11) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "74 - 22",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "18 - 13",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(84 - 20) * 8",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "23 * 67 - 55",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "36 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "77 + 4 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "48 - 30",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(81 - 11) * 9",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "70 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "95 + 4 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(89 - 45) * 7",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(82 - 53) * 7",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(53 - 47) * 9",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "98 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "35 - 11",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "85 + 6 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "68 * 73 - 66",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "22 * 67 - 17",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "44 - 25",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "51 * 57 - 64",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "18 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "25 + 3 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(68 - 67) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(84 - 72) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(61 - 34) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "95 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "47 * 72 - 75",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "91 + 4 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(73 - 21) * 9",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "38 + 98",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "84 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "53 - 16",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(73 - 44) * 7",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "90 + 7 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "82 - 20",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "13 * 21 - 74",
+"difficulty": "hard",
+"pass_rate": 0.5625
+},
+{
+"expression": "85 + 4 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "16 * 28 - 88",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "36 - 18",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "61 + 73",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "63 * 99 - 64",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "78 + 3 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "92 - 34",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "20 + 45",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "22 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "86 + 2 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "76 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "87 * 95 - 33",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "44 + 2 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "18 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(94 - 50) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(45 - 15) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "27 - 17",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "30 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "75 * 83 - 86",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(72 - 41) * 4",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "14 * 44 - 42",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "99 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "54 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(60 - 44) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "58 + 73",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "61 + 88",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "61 * 6",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "88 * 8",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "41 + 98",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "41 * 62 - 12",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "58 + 2 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "20 + 26",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "42 - 33",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(16 - 15) * 7",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "33 + 2 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(83 - 22) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "25 + 30",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "35 + 96",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "50 + 89",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "43 * 61 - 12",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "12 + 7 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "38 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "85 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "18 * 59 - 98",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(47 - 35) * 4",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "77 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "62 + 5 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "79 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "51 - 18",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(19 - 15) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(94 - 53) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "98 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "62 + 8 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(48 - 34) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(91 - 70) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "46 * 3",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "18 + 2 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "74 - 10",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "10 * 92 - 15",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "80 - 40",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(66 - 10) * 4",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "20 + 33",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "41 * 93 - 59",
+"difficulty": "hard",
+"pass_rate": 0.8125
+},
+{
+"expression": "(96 - 42) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "32 + 87",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "32 + 96",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(74 - 27) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "75 + 2 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(50 - 40) * 3",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "80 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(51 - 18) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "28 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "40 + 68",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "43 + 72",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "51 + 2 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "21 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "29 + 58",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(56 - 15) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "42 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "47 + 6 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "24 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "10 + 44",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(23 - 13) * 9",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "54 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "35 * 85 - 52",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "21 + 99",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "73 - 34",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "63 + 7 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "42 + 92",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "69 + 4 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "72 * 2",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "75 + 7 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "46 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "79 + 4 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "27 + 5 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "21 + 33",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(60 - 19) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "43 + 2 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "43 - 16",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(82 - 62) * 3",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "94 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "17 + 22",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "22 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "42 + 75",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(97 - 33) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "66 - 39",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "71 + 2 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "87 * 91 - 40",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "64 - 30",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "49 + 84",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "13 + 41",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(40 - 32) * 4",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "14 + 69",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "61 - 61",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "91 - 22",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "31 + 94",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "70 + 7 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(99 - 95) * 3",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "64 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "18 + 23",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "38 - 20",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "47 + 6 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "27 * 32 - 88",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "82 - 80",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "32 + 51",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "58 * 61 - 32",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "26 * 56 - 56",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "11 * 97 - 76",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(95 - 52) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "47 - 42",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "34 * 75 - 28",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(20 - 19) * 7",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "74 - 57",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "67 + 7 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "59 + 5 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "46 + 6 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "28 + 29",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "33 + 94",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "30 + 96",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(65 - 61) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "49 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "70 - 49",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "10 * 9",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "88 + 6 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(70 - 56) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "53 + 83",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "52 - 14",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "29 * 50 - 23",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "76 - 25",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "13 * 49 - 47",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "30 + 9 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "73 * 84 - 67",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "11 * 7",
+"difficulty": "medium",
+"pass_rate": 0.875
+},
+{
+"expression": "41 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(68 - 17) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "80 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(50 - 41) * 4",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "14 - 10",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "23 * 57 - 34",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "62 + 8 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(65 - 14) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "89 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "54 * 70 - 87",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(73 - 50) * 9",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "14 + 16",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "42 * 95 - 35",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "92 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "73 + 5 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "94 - 84",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(96 - 65) * 9",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "80 - 31",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "97 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "90 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "71 * 7",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "59 + 80",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(89 - 79) * 8",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "96 - 90",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "93 * 5",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "79 * 93 - 15",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(94 - 33) * 7",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "64 + 3 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "20 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "18 + 6 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "70 + 6 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "26 + 72",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(45 - 41) * 9",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "10 * 92 - 72",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "68 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(84 - 74) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "98 + 8 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "16 + 2 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "24 - 15",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "60 - 52",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "92 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(40 - 33) * 7",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "70 * 6",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "41 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "68 * 90 - 43",
+"difficulty": "hard",
+"pass_rate": 0.875
+},
+{
+"expression": "(64 - 23) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "80 * 3",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "36 + 5 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "78 - 76",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(79 - 21) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "58 * 99 - 18",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "98 - 14",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "34 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "65 + 3 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "11 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "60 - 54",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "40 + 77",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "80 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(41 - 36) * 9",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "15 * 83 - 76",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "51 + 91",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "53 * 71 - 10",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(89 - 60) * 3",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "45 * 58 - 80",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "66 + 3 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(83 - 17) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "20 * 68 - 15",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "96 - 83",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "79 - 22",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "45 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "62 - 12",
+"difficulty": "easy",
+"pass_rate": 0.9375
+},
+{
+"expression": "(55 - 51) * 9",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "50 - 37",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "41 * 57 - 43",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "15 * 51 - 10",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(88 - 43) * 3",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "76 + 8 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "68 * 8",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "24 * 61 - 25",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "68 + 89",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "77 - 17",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "39 + 3 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(75 - 60) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "83 + 99",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "74 - 27",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "50 + 59",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(95 - 40) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(74 - 39) * 4",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "20 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "13 + 7 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "92 + 98",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "56 + 90",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "52 * 95 - 41",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(93 - 56) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "41 - 39",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(58 - 46) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "62 * 90 - 25",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "25 * 80 - 53",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "55 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "15 + 5 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "58 + 90",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "12 + 62",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "84 - 23",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "13 * 78 - 29",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "19 + 28",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "53 + 76",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(54 - 53) * 4",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "92 + 2 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "60 + 2 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(81 - 76) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(31 - 21) * 3",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "81 - 48",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "49 - 11",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "70 - 50",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(73 - 15) * 8",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "74 + 91",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "71 - 59",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "49 - 17",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "80 + 2 * 3",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "56 + 4 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "43 + 64",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "44 - 33",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "78 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "73 - 67",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "90 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "17 * 51 - 98",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "43 + 44",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "12 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "28 + 2 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "49 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "38 + 62",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "68 - 39",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "26 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "71 - 67",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "91 - 87",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(45 - 11) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "68 + 4 * 5",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "97 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "72 - 42",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "24 + 80",
+"difficulty": "easy",
+"pass_rate": 0.9375
+},
+{
+"expression": "85 * 93 - 15",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "40 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "41 + 2 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "86 + 88",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "30 * 58 - 12",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "21 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "30 + 4 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(44 - 14) * 7",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "18 * 42 - 53",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "32 + 5 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "74 - 29",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(83 - 22) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "89 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "18 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "68 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "88 + 3 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "85 - 42",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(32 - 26) * 8",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(79 - 65) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "56 + 57",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(55 - 53) * 8",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "20 * 99 - 40",
+"difficulty": "hard",
+"pass_rate": 0.875
+},
+{
+"expression": "34 + 38",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "20 + 42",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "61 + 66",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "31 + 3 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "14 * 72 - 21",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "67 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "98 + 5 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "18 * 36 - 18",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "37 - 34",
+"difficulty": "easy",
+"pass_rate": 0.9375
+},
+{
+"expression": "(91 - 16) * 9",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "60 * 7",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "75 * 3",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "11 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "87 - 81",
+"difficulty": "easy",
+"pass_rate": 0.9375
+},
+{
+"expression": "10 + 41",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "45 + 2 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(60 - 31) * 8",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "80 - 54",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "47 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "43 * 45 - 75",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "70 + 99",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "30 - 20",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "17 + 83",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "42 + 64",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "30 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "28 * 44 - 85",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "93 + 93",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "58 * 97 - 75",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "57 * 98 - 30",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "46 * 54 - 33",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "84 - 43",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "35 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(87 - 19) * 9",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "68 - 35",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "49 * 63 - 53",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "80 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "13 + 30",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "35 + 63",
+"difficulty": "easy",
+"pass_rate": 0.9375
+},
+{
+"expression": "27 + 7 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "85 - 52",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "14 * 37 - 73",
+"difficulty": "hard",
+"pass_rate": 0.875
+},
+{
+"expression": "18 + 5 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "97 - 83",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "11 * 98 - 86",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "39 * 95 - 36",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "29 * 37 - 55",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "54 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(96 - 66) * 3",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(83 - 20) * 4",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "52 * 65 - 91",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "50 + 54",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "78 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "33 + 49",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "20 + 3 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "22 + 3 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "59 + 62",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "26 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "24 + 63",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "21 + 36",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(63 - 38) * 3",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "20 + 2 * 7",
+"difficulty": "medium",
+"pass_rate": 0.9375
+},
+{
+"expression": "(64 - 52) * 3",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "82 * 83 - 38",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "19 + 8 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "53 + 68",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "49 + 54",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "21 + 73",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "16 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "52 * 59 - 51",
+"difficulty": "hard",
+"pass_rate": 0.8125
+},
+{
+"expression": "(57 - 13) * 3",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "40 + 62",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "17 + 4 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "98 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "62 * 87 - 90",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "91 + 2 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "22 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "25 + 98",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "59 * 88 - 76",
+"difficulty": "hard",
+"pass_rate": 0.875
+},
+{
+"expression": "60 - 56",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(92 - 29) * 4",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "35 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "98 - 67",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "70 + 3 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "76 + 95",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "92 - 49",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "94 + 5 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "13 + 15",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "16 + 3 * 7",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "50 * 81 - 11",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "87 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "46 + 90",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "44 * 69 - 31",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "32 * 51 - 87",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "(38 - 15) * 9",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "11 + 51",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "24 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(51 - 30) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "39 + 5 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "31 + 63",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "55 * 94 - 78",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "17 * 95 - 35",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "48 + 92",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "14 + 4 * 6",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "75 - 65",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "91 - 20",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "80 + 91",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "58 + 6 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "99 - 14",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "88 - 24",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(91 - 67) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "52 * 89 - 50",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "38 - 22",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "91 + 93",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "40 + 87",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "(74 - 52) * 7",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "60 * 92 - 43",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "90 - 52",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "16 * 27 - 25",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "61 - 57",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "76 - 19",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "12 * 28 - 16",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "40 * 59 - 19",
+"difficulty": "hard",
+"pass_rate": 0.6875
+},
+{
+"expression": "82 + 6 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "51 + 62",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "94 + 95",
+"difficulty": "easy",
+"pass_rate": 0.9375
+},
+{
+"expression": "58 + 71",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "65 * 97 - 60",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(81 - 19) * 4",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "16 * 99 - 50",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(96 - 52) * 4",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(70 - 39) * 9",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "43 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(89 - 65) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "18 * 57 - 36",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "30 + 2 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "30 + 2 * 2",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(56 - 35) * 5",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "63 + 3 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "(88 - 84) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "29 * 66 - 59",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "60 * 99 - 58",
+"difficulty": "hard",
+"pass_rate": 0.8125
+},
+{
+"expression": "34 * 71 - 22",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "84 * 4",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "55 * 87 - 63",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "34 * 8",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "46 - 12",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "76 - 41",
+"difficulty": "easy",
+"pass_rate": 1.0
+},
+{
+"expression": "69 * 5",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "97 * 99 - 19",
+"difficulty": "hard",
+"pass_rate": 0.875
+},
+{
+"expression": "58 * 93 - 12",
+"difficulty": "hard",
+"pass_rate": 0.9375
+},
+{
+"expression": "(59 - 49) * 6",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "(32 - 20) * 2",
+"difficulty": "hard",
+"pass_rate": 1.0
+},
+{
+"expression": "72 + 8 * 9",
+"difficulty": "medium",
+"pass_rate": 1.0
+},
+{
+"expression": "95 - 17",
+"difficulty": "easy",
+"pass_rate": 1.0
+}
+]

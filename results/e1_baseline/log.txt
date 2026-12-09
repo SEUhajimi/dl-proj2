@@ -1,0 +1,39 @@
+CONFIG: {"run_name": "e1_baseline", "template": "C", "lora_r": 8, "lora_alpha": 16, "lora_targets": ["q_proj", "v_proj"], "lora_dropout": 0.0, "init_adapter": null, "group_size": 4, "prompts_per_step": 8, "max_completion_tokens": 64, "temperature": 1.0, "beta": 0.04, "lr": 5e-05, "weight_decay": 0.0, "warmup_steps": 10, "grad_clip": 1.0, "epochs": 1, "reward": "starter", "difficulty_weights": null, "micro_batch": 8, "eval_every": 75, "max_steps": null, "seed": 0}
+device: NVIDIA GeForce RTX 4090 D torch.bfloat16
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   8%|▊         | 23/290 [00:00<00:01, 215.04it/s]Loading weights:  19%|█▉        | 56/290 [00:00<00:00, 279.98it/s]Loading weights:  30%|███       | 87/290 [00:00<00:00, 291.26it/s]Loading weights:  40%|████      | 117/290 [00:00<00:00, 218.39it/s]Loading weights:  49%|████▊     | 141/290 [00:00<00:00, 214.51it/s]Loading weights:  57%|█████▋    | 165/290 [00:00<00:00, 221.42it/s]Loading weights:  65%|██████▌   | 189/290 [00:00<00:00, 182.80it/s]Loading weights:  72%|███████▏  | 209/290 [00:01<00:00, 184.86it/s]Loading weights:  80%|███████▉  | 231/290 [00:01<00:00, 191.79it/s]Loading weights:  87%|████████▋ | 253/290 [00:01<00:00, 195.83it/s]Loading weights:  96%|█████████▌| 277/290 [00:01<00:00, 207.77it/s]Loading weights: 100%|██████████| 290/290 [00:01<00:00, 206.19it/s]
+trainable params: 540,672
+[val step 0] template=C  overall=0.390  easy=0.650  medium=0.280  hard=0.240  format=0.677  (6.0s)
+step 1/225 reward 0.266 acc 0.219 kl 0.0000 len 13.0 trunc 0.00 zero-adv 0.12 (3s)
+step 10/225 reward 0.494 acc 0.469 kl 0.0362 len 8.6 trunc 0.00 zero-adv 0.25 (21s)
+step 20/225 reward 0.691 acc 0.656 kl 0.0542 len 6.5 trunc 0.00 zero-adv 0.88 (38s)
+step 30/225 reward 0.438 acc 0.375 kl 0.1109 len 8.2 trunc 0.00 zero-adv 1.00 (54s)
+step 40/225 reward 0.606 acc 0.562 kl 0.0612 len 6.2 trunc 0.00 zero-adv 0.88 (69s)
+step 50/225 reward 0.463 acc 0.406 kl 0.1473 len 6.6 trunc 0.00 zero-adv 0.75 (85s)
+step 60/225 reward 0.916 acc 0.906 kl 0.1478 len 6.3 trunc 0.00 zero-adv 0.88 (104s)
+step 70/225 reward 0.550 acc 0.500 kl 0.1257 len 6.7 trunc 0.00 zero-adv 1.00 (117s)
+[val step 75] template=C  overall=0.500  easy=0.970  medium=0.460  hard=0.070  format=0.980  (3.1s)
+step 80/225 reward 0.431 acc 0.375 kl 0.0723 len 7.2 trunc 0.00 zero-adv 0.88 (131s)
+step 90/225 reward 0.663 acc 0.625 kl 0.1214 len 6.4 trunc 0.00 zero-adv 1.00 (146s)
+step 100/225 reward 0.325 acc 0.250 kl 0.1031 len 7.1 trunc 0.00 zero-adv 1.00 (160s)
+step 110/225 reward 0.319 acc 0.250 kl 0.1443 len 6.6 trunc 0.00 zero-adv 0.75 (172s)
+step 120/225 reward 0.434 acc 0.375 kl 0.1560 len 7.3 trunc 0.00 zero-adv 0.88 (186s)
+step 130/225 reward 0.466 acc 0.406 kl 0.0649 len 6.8 trunc 0.00 zero-adv 0.88 (201s)
+step 140/225 reward 0.688 acc 0.656 kl 0.1372 len 6.7 trunc 0.00 zero-adv 0.75 (213s)
+step 150/225 reward 0.887 acc 0.875 kl 0.0584 len 6.6 trunc 0.00 zero-adv 1.00 (225s)
+[val step 150] template=C  overall=0.503  easy=0.970  medium=0.470  hard=0.070  format=1.000  (2.0s)
+step 160/225 reward 0.663 acc 0.625 kl 0.2186 len 6.4 trunc 0.00 zero-adv 0.75 (239s)
+step 170/225 reward 0.466 acc 0.406 kl 0.1007 len 7.0 trunc 0.00 zero-adv 0.88 (251s)
+step 180/225 reward 0.325 acc 0.250 kl 0.0970 len 6.8 trunc 0.00 zero-adv 1.00 (265s)
+step 190/225 reward 0.663 acc 0.625 kl 0.0837 len 6.8 trunc 0.00 zero-adv 1.00 (276s)
+step 200/225 reward 0.550 acc 0.500 kl 0.0496 len 6.9 trunc 0.00 zero-adv 1.00 (291s)
+step 210/225 reward 0.600 acc 0.562 kl 1.2295 len 6.5 trunc 0.00 zero-adv 0.62 (303s)
+step 220/225 reward 0.663 acc 0.625 kl 0.1674 len 6.3 trunc 0.00 zero-adv 1.00 (316s)
+[val step 225] template=C  overall=0.503  easy=0.970  medium=0.470  hard=0.070  format=1.000  (1.9s)
+training time: 323s
+   ✗ [easy] 46 + 83 = 129 | pred=130 | FINAL: 130
+   ✗ [easy] 85 + 94 = 179 | pred=180 | FINAL: 180
+   ✗ [medium] 50 + 8 * 9 = 122 | pred=130 | FINAL: 130
+   ✗ [medium] 86 + 5 * 7 = 121 | pred=86 | FINAL: 86
+   ✗ [hard] 66 * 78 - 26 = 5122 | pred=4680 | FINAL: 4680
+   ✗ [hard] (75 - 23) * 7 = 364 | pred=615 | FINAL: 615
+DONE

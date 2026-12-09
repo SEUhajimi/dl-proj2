@@ -1,0 +1,27 @@
+SFT CONFIG: {"template": "C", "samples_per_q": 8, "sample_temperature": 0.7, "sample_max_tokens": 128, "gen_batch": 48, "keep_per_q": 2, "prefer_steps": true, "lora_r": 8, "lora_alpha": 16, "lora_targets": ["q_proj", "v_proj"], "lr": 0.0002, "epochs": 2, "batch_size": 16, "warmup_steps": 10, "limit_q": null, "seed": 0}
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  18%|█▊        | 52/290 [00:00<00:00, 514.79it/s]Loading weights:  36%|███▌      | 104/290 [00:00<00:00, 464.00it/s]Loading weights:  52%|█████▏    | 151/290 [00:00<00:00, 348.99it/s]Loading weights:  65%|██████▌   | 189/290 [00:00<00:00, 356.60it/s]Loading weights:  78%|███████▊  | 227/290 [00:00<00:00, 360.73it/s]Loading weights:  92%|█████████▏| 268/290 [00:00<00:00, 375.43it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 404.13it/s]
+  sampled 6/1800  kept 4  (1s)
+  sampled 156/1800  kept 125  (21s)
+  sampled 306/1800  kept 244  (43s)
+  sampled 456/1800  kept 366  (66s)
+  sampled 606/1800  kept 484  (86s)
+  sampled 756/1800  kept 597  (109s)
+  sampled 906/1800  kept 708  (131s)
+  sampled 1056/1800  kept 821  (155s)
+  sampled 1206/1800  kept 944  (178s)
+  sampled 1356/1800  kept 1047  (199s)
+  sampled 1506/1800  kept 1167  (219s)
+  sampled 1656/1800  kept 1284  (240s)
+rejection sampling: 1403 examples, coverage (≥1 correct) {"easy": 0.9316666666666666, "medium": 0.54, "hard": 0.6333333333333333}, 261s
+   [easy] 66 - 41  ->  FINAL: 25
+   [easy] 69 + 92  ->  FINAL: 161
+   [medium] 47 * 4  ->  FINAL: 188
+   [medium] 50 * 2  ->  FINAL: 100
+   [hard] 33 * 50 - 83  ->  33 * 50 = 1650 ⏎ 1650 - 83 = 1567 ⏎ FINAL: 1567
+   [hard] (59 - 58) * 5  ->  59 - 58 = 1 ⏎ 1 * 5 = 5 ⏎ FINAL: 5
+SFT trainable params: 540,672
+  sft step 1/176 loss 0.0737
+  sft step 50/176 loss 0.0462
+  sft step 100/176 loss 0.0270
+  sft step 150/176 loss 0.0254
+[SFT-only] template=C  overall=0.930  easy=0.980  medium=0.950  hard=0.860  format=1.000  (4.7s)

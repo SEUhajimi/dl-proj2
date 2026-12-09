@@ -1,0 +1,28 @@
+SFT CONFIG: {"template": "D", "samples_per_q": 8, "sample_temperature": 0.7, "sample_max_tokens": 128, "gen_batch": 48, "keep_per_q": 2, "prefer_steps": true, "rank": "steps", "sft_data": "/root/autodl-tmp/p2/runs/p2d_star2/sft_data.json", "sample_adapter": null, "lora_r": 1, "lora_alpha": 2, "lora_targets": ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"], "lr": 0.0002, "epochs": 2, "batch_size": 8, "warmup_steps": 10, "limit_q": null, "seed": 0}
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  11%|█▏        | 33/290 [00:00<00:00, 324.58it/s]Loading weights:  23%|██▎       | 66/290 [00:00<00:01, 201.69it/s]Loading weights:  31%|███       | 89/290 [00:00<00:01, 161.36it/s]Loading weights:  37%|███▋      | 107/290 [00:00<00:01, 166.08it/s]Loading weights:  43%|████▎     | 125/290 [00:00<00:01, 134.53it/s]Loading weights:  50%|█████     | 145/290 [00:00<00:00, 150.11it/s]Loading weights:  57%|█████▋    | 164/290 [00:00<00:00, 160.20it/s]Loading weights:  63%|██████▎   | 182/290 [00:01<00:00, 163.50it/s]Loading weights:  69%|██████▉   | 200/290 [00:01<00:00, 164.85it/s]Loading weights:  75%|███████▌  | 218/290 [00:01<00:00, 134.18it/s]Loading weights:  80%|████████  | 233/290 [00:01<00:00, 136.89it/s]Loading weights:  86%|████████▌ | 248/290 [00:01<00:00, 140.20it/s]Loading weights:  91%|█████████ | 263/290 [00:01<00:00, 141.46it/s]Loading weights:  96%|█████████▌| 278/290 [00:01<00:00, 115.06it/s]Loading weights: 100%|██████████| 290/290 [00:01<00:00, 151.78it/s]
+reusing 3173 examples from /root/autodl-tmp/p2/runs/p2d_star2/sft_data.json
+rejection sampling: 3173 examples, coverage (≥1 correct) {"easy": 1.0, "medium": 1.0, "hard": 0.9883333333333333}, 0s
+   [easy] 66 - 41  ->  66 - 41 = 25 ⏎ FINAL: 25
+   [easy] 66 - 41  ->  FINAL: 25
+   [medium] 54 + 5 * 9  ->  54 + 5 * 9 = 54 + (5 * 9) = 54 + 45 = 99 ⏎ FINAL: 99
+   [medium] 54 + 5 * 9  ->  54 + 5 * 9 = 54 + 45 = 99 ⏎ FINAL: 99
+   [hard] 33 * 50 - 83  ->  33 * 50 - 83 = 1650 - 83 = 1567 ⏎ FINAL: 1567
+   [hard] 33 * 50 - 83  ->  33 * 50 = 1650 ⏎ 1650 - 83 = 1567 ⏎ FINAL: 1567
+SFT trainable params: 549,888
+  sft step 1/794 loss 0.1566
+  sft step 50/794 loss 0.0384
+  sft step 100/794 loss 0.0795
+  sft step 150/794 loss 0.0435
+  sft step 200/794 loss 0.0482
+  sft step 250/794 loss 0.0853
+  sft step 300/794 loss 0.0441
+  sft step 350/794 loss 0.0525
+  sft step 400/794 loss 0.0329
+  sft step 450/794 loss 0.0435
+  sft step 500/794 loss 0.0427
+  sft step 550/794 loss 0.0973
+  sft step 600/794 loss 0.0463
+  sft step 650/794 loss 0.0299
+  sft step 700/794 loss 0.0741
+  sft step 750/794 loss 0.0671
+[SFT-only] template=D  overall=0.987  easy=1.000  medium=0.990  hard=0.970  format=1.000  (11.4s)

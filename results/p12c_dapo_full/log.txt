@@ -1,0 +1,22 @@
+CONFIG: {"run_name": "p12c_dapo_full", "template": "E", "lora_r": 8, "lora_alpha": 16, "lora_targets": ["q_proj", "v_proj"], "lora_dropout": 0.0, "init_adapter": "/root/autodl-tmp/p2/runs/p8b_E_r4_mlp2/adapter_sft", "group_size": 16, "prompts_per_step": 32, "max_completion_tokens": 128, "temperature": 1.0, "beta": 0.0, "lr": 1e-05, "weight_decay": 0.0, "warmup_steps": 3, "grad_clip": 1.0, "epochs": 50, "reward": "binary", "difficulty_weights": null, "micro_batch": 8, "eval_every": 5, "max_steps": 40, "loss_type": "dapo", "oversample": 2, "gen_chunk": 8, "focus_file": null, "focus_max": 0.999, "seed": 0}
+device: NVIDIA GeForce RTX 4090 D torch.bfloat16
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  24%|██▍       | 71/290 [00:00<00:00, 418.30it/s]Loading weights:  39%|███▉      | 113/290 [00:00<00:00, 390.75it/s]Loading weights:  52%|█████▏    | 152/290 [00:00<00:00, 294.77it/s]Loading weights:  63%|██████▎   | 183/290 [00:00<00:00, 286.58it/s]Loading weights:  75%|███████▍  | 217/290 [00:00<00:00, 300.99it/s]Loading weights:  86%|████████▌ | 248/290 [00:00<00:00, 243.31it/s]Loading weights:  94%|█████████▍| 274/290 [00:00<00:00, 245.39it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 292.57it/s]
+trainable params: 964,608
+[val step 0] template=E  overall=0.993  easy=1.000  medium=1.000  hard=0.980  format=1.000  (13.9s)
+step 1/40 reward 0.999 acc 0.999 kl 0.0000 len 73.4 trunc 0.00 zero-adv 0.98 (32s)
+[val step 5] template=E  overall=0.987  easy=1.000  medium=0.990  hard=0.970  format=1.000  (12.0s)
+  new best val 0.987 at step 5
+step 10: all groups uniform, skipped
+[val step 15] template=E  overall=0.990  easy=1.000  medium=0.990  hard=0.980  format=1.000  (12.3s)
+  new best val 0.990 at step 15
+step 20/40 reward 0.998 acc 0.998 kl 0.0000 len 60.9 trunc 0.00 zero-adv 0.97 (692s)
+[val step 20] template=E  overall=0.990  easy=1.000  medium=0.990  hard=0.980  format=1.000  (12.7s)
+[val step 25] template=E  overall=0.990  easy=1.000  medium=0.990  hard=0.980  format=1.000  (12.2s)
+step 29: all groups uniform, skipped
+step 30/40 reward 0.998 acc 0.998 kl 0.0000 len 67.4 trunc 0.00 zero-adv 0.98 (1043s)
+[val step 30] template=E  overall=0.990  easy=1.000  medium=0.990  hard=0.980  format=1.000  (11.6s)
+step 31: all groups uniform, skipped
+[val step 35] template=E  overall=0.990  easy=1.000  medium=0.990  hard=0.980  format=1.000  (11.6s)
+step 40/40 reward 0.998 acc 0.998 kl 0.0000 len 79.8 trunc 0.03 zero-adv 0.97 (1377s)
+[val step 40] template=E  overall=0.987  easy=1.000  medium=0.990  hard=0.970  format=1.000  (12.0s)
+training time: 1377s

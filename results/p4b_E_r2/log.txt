@@ -1,0 +1,27 @@
+SFT CONFIG: {"template": "E", "samples_per_q": 16, "sample_temperature": 0.7, "sample_max_tokens": 128, "gen_batch": 96, "keep_per_q": 2, "prefer_steps": true, "rank": "canonical", "sft_data": "/root/autodl-tmp/p2/runs/p4b_sft_data.json", "sample_adapter": null, "lora_r": 1, "lora_alpha": 2, "lora_targets": ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"], "lr": 0.0002, "epochs": 2, "batch_size": 8, "warmup_steps": 10, "limit_q": null, "seed": 0}
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  26%|██▌       | 76/290 [00:00<00:00, 530.23it/s]Loading weights:  45%|████▍     | 130/290 [00:00<00:00, 471.74it/s]Loading weights:  61%|██████    | 177/290 [00:00<00:00, 356.92it/s]Loading weights:  74%|███████▍  | 215/290 [00:00<00:00, 347.75it/s]Loading weights:  87%|████████▋ | 251/290 [00:00<00:00, 344.31it/s]Loading weights:  99%|█████████▊| 286/290 [00:00<00:00, 345.05it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 371.69it/s]
+reusing 2943 examples from /root/autodl-tmp/p2/runs/p4b_sft_data.json
+rejection sampling: 2943 examples, coverage (≥1 correct) {"easy": 0.9966666666666667, "medium": 1.0, "hard": 0.9216666666666666}, 0s
+   [easy] 66 - 41  ->  66 - 41 = 25 ⏎ FINAL: 25
+   [easy] 66 - 41  ->  66 - 41 = 25 ⏎  ⏎ FINAL: 25
+   [medium] 54 + 5 * 9  ->  54 + 5 * 9 = 54 + (5 * 9) = 54 + 45 = 99 ⏎ FINAL: 99
+   [medium] 54 + 5 * 9  ->  54 + 5 * 9 = 54 + 45 = 99 ⏎ FINAL: 99
+   [hard] 33 * 50 - 83  ->  33 * 50 - 83 = 33 * 50 - 83 = 1650 - 83 = 1567 ⏎ FINAL: 1567
+   [hard] 33 * 50 - 83  ->  33 * 50 - 83 = 1650 - 83 = 1567 ⏎ FINAL: 1567
+SFT trainable params: 549,888
+  sft step 1/736 loss 0.1831
+  sft step 50/736 loss 0.0566
+  sft step 100/736 loss 0.0684
+  sft step 150/736 loss 0.0774
+  sft step 200/736 loss 0.0425
+  sft step 250/736 loss 0.0507
+  sft step 300/736 loss 0.0264
+  sft step 350/736 loss 0.0419
+  sft step 400/736 loss 0.0527
+  sft step 450/736 loss 0.0464
+  sft step 500/736 loss 0.0613
+  sft step 550/736 loss 0.0625
+  sft step 600/736 loss 0.0637
+  sft step 650/736 loss 0.0298
+  sft step 700/736 loss 0.0431
+[SFT-only] template=E  overall=0.960  easy=1.000  medium=1.000  hard=0.880  format=1.000  (12.3s)

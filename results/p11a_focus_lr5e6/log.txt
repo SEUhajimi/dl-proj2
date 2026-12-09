@@ -1,0 +1,39 @@
+CONFIG: {"run_name": "p11a_focus_lr5e6", "template": "E", "lora_r": 8, "lora_alpha": 16, "lora_targets": ["q_proj", "v_proj"], "lora_dropout": 0.0, "init_adapter": "/root/autodl-tmp/p2/runs/p8b_E_r4_mlp2/adapter_sft", "group_size": 16, "prompts_per_step": 8, "max_completion_tokens": 128, "temperature": 1.0, "beta": 0.1, "lr": 5e-06, "weight_decay": 0.0, "warmup_steps": 10, "grad_clip": 1.0, "epochs": 20, "reward": "binary", "difficulty_weights": null, "micro_batch": 8, "eval_every": 10, "max_steps": 120, "loss_type": "grpo", "oversample": 2, "focus_file": "/root/autodl-tmp/p2/runs/p11/pass_rate_p8b.json", "focus_max": 0.999, "seed": 0}
+device: NVIDIA GeForce RTX 4090 D torch.bfloat16
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  17%|█▋        | 49/290 [00:00<00:00, 332.78it/s]Loading weights:  29%|██▊       | 83/290 [00:00<00:00, 316.84it/s]Loading weights:  40%|███▉      | 115/290 [00:00<00:00, 318.02it/s]Loading weights:  51%|█████     | 147/290 [00:00<00:00, 314.41it/s]Loading weights:  62%|██████▏   | 179/290 [00:00<00:00, 245.06it/s]Loading weights:  71%|███████▏  | 207/290 [00:00<00:00, 253.71it/s]Loading weights:  81%|████████  | 234/290 [00:00<00:00, 253.13it/s]Loading weights:  92%|█████████▏| 267/290 [00:00<00:00, 272.38it/s]Loading weights: 100%|██████████| 290/290 [00:01<00:00, 275.36it/s]
+trainable params: 964,608
+focus: 157 train questions with pass rate <= 0.999
+[val step 0] template=E  overall=0.993  easy=1.000  medium=1.000  hard=0.980  format=1.000  (13.6s)
+step 1/120 reward 0.926 acc 0.926 kl 0.0000 len 57.9 trunc 0.00 zero-adv 0.56 (10s)
+step 10/120 reward 0.922 acc 0.922 kl 0.0001 len 72.6 trunc 0.00 zero-adv 0.75 (79s)
+[val step 10] template=E  overall=0.993  easy=1.000  medium=1.000  hard=0.980  format=1.000  (11.7s)
+  new best val 0.993 at step 10
+step 20/120 reward 0.930 acc 0.930 kl 0.0002 len 74.7 trunc 0.00 zero-adv 0.88 (169s)
+[val step 20] template=E  overall=0.993  easy=1.000  medium=1.000  hard=0.980  format=1.000  (12.3s)
+step 30/120 reward 0.988 acc 0.988 kl 0.0002 len 75.3 trunc 0.00 zero-adv 0.88 (249s)
+[val step 30] template=E  overall=0.993  easy=1.000  medium=1.000  hard=0.980  format=1.000  (11.6s)
+step 40/120 reward 0.980 acc 0.980 kl 0.0002 len 59.9 trunc 0.02 zero-adv 0.75 (333s)
+[val step 40] template=E  overall=0.990  easy=1.000  medium=0.990  hard=0.980  format=1.000  (11.9s)
+step 47: all groups uniform, skipped
+step 50/120 reward 0.910 acc 0.910 kl 0.0010 len 79.8 trunc 0.03 zero-adv 0.69 (415s)
+[val step 50] template=E  overall=0.993  easy=1.000  medium=1.000  hard=0.980  format=1.000  (11.6s)
+step 60/120 reward 0.984 acc 0.984 kl 0.0005 len 84.9 trunc 0.03 zero-adv 0.88 (498s)
+[val step 60] template=E  overall=0.993  easy=1.000  medium=1.000  hard=0.980  format=1.000  (11.8s)
+step 63: all groups uniform, skipped
+step 70/120 reward 0.973 acc 0.973 kl 0.0015 len 60.1 trunc 0.00 zero-adv 0.94 (576s)
+[val step 70] template=E  overall=0.993  easy=1.000  medium=1.000  hard=0.980  format=1.000  (11.8s)
+step 80/120 reward 0.988 acc 0.988 kl 0.0001 len 63.1 trunc 0.02 zero-adv 0.81 (659s)
+[val step 80] template=E  overall=0.993  easy=1.000  medium=1.000  hard=0.980  format=1.000  (11.5s)
+step 83: all groups uniform, skipped
+step 90/120 reward 0.973 acc 0.973 kl 0.0013 len 64.1 trunc 0.00 zero-adv 0.88 (744s)
+[val step 90] template=E  overall=0.993  easy=1.000  medium=1.000  hard=0.980  format=1.000  (12.4s)
+step 100/120 reward 0.949 acc 0.949 kl 0.0043 len 76.1 trunc 0.00 zero-adv 0.88 (824s)
+[val step 100] template=E  overall=0.993  easy=1.000  medium=1.000  hard=0.980  format=1.000  (11.7s)
+step 105: all groups uniform, skipped
+step 110: all groups uniform, skipped
+step 120/120 reward 0.988 acc 0.988 kl 0.0010 len 55.6 trunc 0.00 zero-adv 0.88 (980s)
+[val step 120] template=E  overall=0.993  easy=1.000  medium=1.000  hard=0.980  format=1.000  (12.0s)
+training time: 980s
+   ✗ [hard] 63 * 73 - 16 = 4583 | pred=4593 | 63 * 73 = 63 * 70 + 63 * 3 = 4410 + 189 = 4609 ⏎ 4609 - 16 = 4593 ⏎ FINAL: 4593
+   ✗ [hard] 56 * 78 - 25 = 4343 | pred=4443 | 56 * 78 - 25 = 50 * 78 + 6 * 78 - 25 = 4000 + 468 - 25 = 4468 - 25 = 4443 ⏎ FINAL: 4443
+DONE

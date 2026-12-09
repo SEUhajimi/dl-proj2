@@ -1,0 +1,80 @@
+SFT CONFIG: {"template": "G", "samples_per_q": 24, "sample_temperature": 0.7, "sample_max_tokens": 128, "gen_batch": 96, "keep_per_q": 2, "prefer_steps": true, "rank": "goat", "repeat": {"hard": 2}, "sft_data": null, "lora_rank_pattern": {"gate_proj": 2, "up_proj": 2, "down_proj": 2}, "lora_alpha_pattern": {"gate_proj": 16, "up_proj": 16, "down_proj": 16}, "sample_adapter": "/root/autodl-tmp/p2/runs/p10a_G_goat/adapter_sft", "lora_r": 1, "lora_alpha": 8, "lora_targets": ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"], "lr": 0.0002, "epochs": 4, "batch_size": 8, "warmup_steps": 10, "limit_q": null, "seed": 0}
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  20%|█▉        | 57/290 [00:00<00:00, 567.19it/s]Loading weights:  39%|███▉      | 114/290 [00:00<00:00, 343.70it/s]Loading weights:  53%|█████▎    | 154/290 [00:00<00:00, 276.85it/s]Loading weights:  64%|██████▍   | 185/290 [00:00<00:00, 227.94it/s]Loading weights:  72%|███████▏  | 210/290 [00:00<00:00, 231.89it/s]Loading weights:  81%|████████  | 235/290 [00:00<00:00, 235.42it/s]Loading weights:  90%|████████▉ | 260/290 [00:01<00:00, 237.54it/s]Loading weights:  98%|█████████▊| 285/290 [00:01<00:00, 234.61it/s]Loading weights: 100%|██████████| 290/290 [00:01<00:00, 259.21it/s]
+sampling with adapter /root/autodl-tmp/p2/runs/p10a_G_goat/adapter_sft
+  sampled 4/1800  kept 8  (5s)
+  sampled 104/1800  kept 206  (90s)
+  sampled 204/1800  kept 402  (183s)
+  sampled 304/1800  kept 599  (270s)
+  sampled 404/1800  kept 796  (361s)
+  sampled 504/1800  kept 992  (448s)
+  sampled 604/1800  kept 1188  (538s)
+  sampled 704/1800  kept 1385  (626s)
+  sampled 804/1800  kept 1584  (707s)
+  sampled 904/1800  kept 1780  (797s)
+  sampled 1004/1800  kept 1979  (895s)
+  sampled 1104/1800  kept 2178  (982s)
+  sampled 1204/1800  kept 2373  (1059s)
+  sampled 1304/1800  kept 2570  (1151s)
+  sampled 1404/1800  kept 2769  (1253s)
+  sampled 1504/1800  kept 2966  (1345s)
+  sampled 1604/1800  kept 3162  (1443s)
+  sampled 1704/1800  kept 3358  (1544s)
+template-G place-value format in kept traces: 633/3546
+rejection sampling: 3546 examples, coverage (≥1 correct) {"easy": 1.0, "medium": 1.0, "hard": 0.9983333333333333}, 1640s
+   [easy] 66 - 41  ->  66 - 41 = 25 ⏎ FINAL: 25
+   [easy] 66 - 41  ->  66 - 41 = 25 ⏎  ⏎ FINAL: 25
+   [medium] 54 + 5 * 9  ->  54 + 5 * 9 = 54 + 5 * 9 = 54 + 45 = 54 + 40 + 5 = 94 + 5 = 99 ⏎ FINAL: 99
+   [medium] 54 + 5 * 9  ->  54 + 5 * 9 = 54 + (5 * 9) = 54 + 45 ⏎ 54 + 45 = 54 + 40 + 5 = 94 + 5 = 99 ⏎ FINAL: 99
+   [hard] 33 * 50 - 83  ->  33 * 50 - 83 = 33 * 50 - 83 = 1650 - 83 = 1567 ⏎ FINAL: 1567
+   [hard] 33 * 50 - 83  ->  33 * 50 - 83 = 33 * 50 - 83 = 1650 - 83 ⏎ 1650 - 83 = 1567 ⏎ FINAL: 1567
+SFT trainable params: 964,608
+SFT examples after reweighting: 4721
+  sft step 1/2364 loss 0.2460
+  sft step 50/2364 loss 0.0505
+  sft step 100/2364 loss 0.0609
+  sft step 150/2364 loss 0.0311
+  sft step 200/2364 loss 0.0313
+  sft step 250/2364 loss 0.0245
+  sft step 300/2364 loss 0.0403
+  sft step 350/2364 loss 0.0406
+  sft step 400/2364 loss 0.0318
+  sft step 450/2364 loss 0.0454
+  sft step 500/2364 loss 0.0353
+  sft step 550/2364 loss 0.0337
+  sft step 600/2364 loss 0.0193
+  sft step 650/2364 loss 0.0237
+  sft step 700/2364 loss 0.0234
+  sft step 750/2364 loss 0.0369
+  sft step 800/2364 loss 0.0425
+  sft step 850/2364 loss 0.0208
+  sft step 900/2364 loss 0.0224
+  sft step 950/2364 loss 0.0252
+  sft step 1000/2364 loss 0.0280
+  sft step 1050/2364 loss 0.0202
+  sft step 1100/2364 loss 0.0326
+  sft step 1150/2364 loss 0.0281
+  sft step 1200/2364 loss 0.0186
+  sft step 1250/2364 loss 0.0212
+  sft step 1300/2364 loss 0.0249
+  sft step 1350/2364 loss 0.0153
+  sft step 1400/2364 loss 0.0180
+  sft step 1450/2364 loss 0.0248
+  sft step 1500/2364 loss 0.0379
+  sft step 1550/2364 loss 0.0143
+  sft step 1600/2364 loss 0.0283
+  sft step 1650/2364 loss 0.0197
+  sft step 1700/2364 loss 0.0212
+  sft step 1750/2364 loss 0.0215
+  sft step 1800/2364 loss 0.0187
+  sft step 1850/2364 loss 0.0193
+  sft step 1900/2364 loss 0.0189
+  sft step 1950/2364 loss 0.0159
+  sft step 2000/2364 loss 0.0248
+  sft step 2050/2364 loss 0.0214
+  sft step 2100/2364 loss 0.0191
+  sft step 2150/2364 loss 0.0197
+  sft step 2200/2364 loss 0.0272
+  sft step 2250/2364 loss 0.0226
+  sft step 2300/2364 loss 0.0187
+  sft step 2350/2364 loss 0.0146
+[SFT-only] template=G  overall=0.967  easy=1.000  medium=0.970  hard=0.930  format=1.000  (17.6s)

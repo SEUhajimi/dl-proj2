@@ -1,0 +1,54 @@
+CONFIG: {"run_name": "p3g_allr1_binary", "template": "D", "lora_r": 8, "lora_alpha": 16, "lora_targets": ["q_proj", "v_proj"], "lora_dropout": 0.0, "init_adapter": "/root/autodl-tmp/p2/runs/p2f_all_r1/adapter_sft", "group_size": 8, "prompts_per_step": 8, "max_completion_tokens": 128, "temperature": 1.0, "beta": 0.04, "lr": 1e-05, "weight_decay": 0.0, "warmup_steps": 10, "grad_clip": 1.0, "epochs": 3, "reward": "binary", "difficulty_weights": {"easy": 1, "medium": 2, "hard": 3}, "micro_batch": 8, "eval_every": 25, "max_steps": null, "oversample": 3, "seed": 0}
+device: NVIDIA GeForce RTX 4090 D torch.bfloat16
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  13%|█▎        | 39/290 [00:00<00:01, 220.76it/s]Loading weights:  24%|██▍       | 71/290 [00:00<00:00, 258.44it/s]Loading weights:  34%|███▍      | 99/290 [00:00<00:00, 262.38it/s]Loading weights:  45%|████▌     | 131/290 [00:00<00:00, 282.12it/s]Loading weights:  58%|█████▊    | 167/290 [00:00<00:00, 304.75it/s]Loading weights:  69%|██████▊   | 199/290 [00:00<00:00, 304.26it/s]Loading weights:  80%|███████▉  | 231/290 [00:00<00:00, 308.70it/s]Loading weights:  91%|█████████ | 263/290 [00:00<00:00, 311.38it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 294.13it/s]
+trainable params: 549,888
+[val step 0] template=D  overall=0.987  easy=1.000  medium=0.990  hard=0.970  format=1.000  (12.3s)
+step 1/225 reward 0.943 acc 0.943 kl 0.0000 len 50.7 trunc 0.00 zero-adv 0.58 (9s)
+step 10/225 reward 0.943 acc 0.943 kl 0.0003 len 42.9 trunc 0.00 zero-adv 0.71 (80s)
+step 20/225 reward 0.953 acc 0.953 kl 0.0008 len 50.9 trunc 0.00 zero-adv 0.79 (157s)
+[val step 25] template=D  overall=0.983  easy=1.000  medium=0.980  hard=0.970  format=1.000  (10.5s)
+  new best val 0.983 at step 25
+step 30/225 reward 0.995 acc 0.995 kl 0.0013 len 36.8 trunc 0.00 zero-adv 0.96 (246s)
+step 40/225 reward 0.974 acc 0.974 kl 0.0016 len 43.2 trunc 0.00 zero-adv 0.83 (318s)
+step 50/225 reward 0.979 acc 0.979 kl 0.0023 len 55.2 trunc 0.00 zero-adv 0.88 (389s)
+[val step 50] template=D  overall=0.987  easy=1.000  medium=0.990  hard=0.970  format=1.000  (10.0s)
+  new best val 0.987 at step 50
+step 56: all groups uniform, skipped
+step 60/225 reward 0.984 acc 0.984 kl 0.0018 len 60.1 trunc 0.00 zero-adv 0.92 (467s)
+step 70/225 reward 0.984 acc 0.984 kl 0.0026 len 57.7 trunc 0.00 zero-adv 0.92 (532s)
+[val step 75] template=D  overall=0.987  easy=1.000  medium=0.990  hard=0.970  format=1.000  (9.9s)
+step 76: all groups uniform, skipped
+step 80/225 reward 0.974 acc 0.974 kl 0.0028 len 62.0 trunc 0.00 zero-adv 0.88 (605s)
+step 83: all groups uniform, skipped
+step 90/225 reward 0.943 acc 0.943 kl 0.0052 len 57.1 trunc 0.04 zero-adv 0.88 (685s)
+step 100/225 reward 0.953 acc 0.953 kl 0.0074 len 56.8 trunc 0.00 zero-adv 0.79 (751s)
+[val step 100] template=D  overall=0.987  easy=1.000  medium=0.990  hard=0.970  format=1.000  (10.1s)
+step 110/225 reward 0.990 acc 0.990 kl 0.0061 len 17.8 trunc 0.00 zero-adv 0.92 (829s)
+step 120/225 reward 0.948 acc 0.948 kl 0.0041 len 56.1 trunc 0.00 zero-adv 0.75 (893s)
+[val step 125] template=D  overall=0.987  easy=1.000  medium=0.990  hard=0.970  format=1.000  (9.0s)
+step 127: all groups uniform, skipped
+step 130/225 reward 0.984 acc 0.984 kl 0.0176 len 48.3 trunc 0.00 zero-adv 0.88 (965s)
+step 140/225 reward 0.990 acc 0.990 kl 0.0043 len 50.8 trunc 0.00 zero-adv 0.92 (1021s)
+step 150/225 reward 0.948 acc 0.948 kl 0.0073 len 58.2 trunc 0.04 zero-adv 0.75 (1078s)
+[val step 150] template=D  overall=0.987  easy=1.000  medium=0.990  hard=0.970  format=1.000  (9.0s)
+step 155: all groups uniform, skipped
+step 156: all groups uniform, skipped
+step 160/225 reward 0.974 acc 0.974 kl 0.0094 len 46.3 trunc 0.00 zero-adv 0.83 (1143s)
+step 170/225 reward 0.964 acc 0.964 kl 0.0113 len 44.0 trunc 0.00 zero-adv 0.79 (1204s)
+step 174: all groups uniform, skipped
+[val step 175] template=D  overall=0.987  easy=1.000  medium=0.990  hard=0.970  format=1.000  (8.8s)
+step 180/225 reward 0.984 acc 0.984 kl 0.0113 len 53.9 trunc 0.00 zero-adv 0.92 (1268s)
+step 183: all groups uniform, skipped
+step 187: all groups uniform, skipped
+step 188: all groups uniform, skipped
+step 190: all groups uniform, skipped
+step 200/225 reward 0.984 acc 0.984 kl 0.0214 len 60.9 trunc 0.00 zero-adv 0.96 (1378s)
+[val step 200] template=D  overall=0.987  easy=1.000  medium=0.990  hard=0.970  format=1.000  (9.2s)
+step 210/225 reward 0.974 acc 0.974 kl 0.0067 len 56.2 trunc 0.06 zero-adv 0.83 (1444s)
+step 220/225 reward 0.995 acc 0.995 kl 0.0020 len 59.8 trunc 0.00 zero-adv 0.96 (1496s)
+[val step 225] template=D  overall=0.987  easy=1.000  medium=0.990  hard=0.970  format=1.000  (8.7s)
+training time: 1525s
+   ✗ [medium] 66 * 3 = 198 | pred=208 | 66 * 3 = 208 ⏎ FINAL: 208
+   ✗ [hard] 57 * 79 - 22 = 4481 | pred=4581 | 57 * 79 = 57 * 70 + 57 * 9 = 4090 + 513 = 4603 ⏎ 4603 - 22 = 4581 ⏎ FINAL: 4581
+   ✗ [hard] 78 * 97 - 68 = 7498 | pred=7508 | 78 * 97 = 78 * (100 - 3) = 7800 - 234 = 7566 ⏎ 7566 - 68 = 7508 ⏎ FINAL: 7508
+DONE

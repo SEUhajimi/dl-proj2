@@ -1,0 +1,100 @@
+CONFIG: {"run_name": "p7a_grpo_p6d", "template": "E", "lora_r": 8, "lora_alpha": 16, "lora_targets": ["q_proj", "v_proj"], "lora_dropout": 0.0, "init_adapter": "/root/autodl-tmp/p2/runs/p6d_E_a8_ep4_hx2/adapter_sft", "group_size": 8, "prompts_per_step": 8, "max_completion_tokens": 128, "temperature": 1.0, "beta": 0.04, "lr": 1e-05, "weight_decay": 0.0, "warmup_steps": 10, "grad_clip": 1.0, "epochs": 3, "reward": "binary", "difficulty_weights": {"easy": 1, "medium": 2, "hard": 3}, "micro_batch": 8, "eval_every": 25, "max_steps": null, "loss_type": "grpo", "oversample": 3, "seed": 0}
+device: NVIDIA GeForce RTX 4090 D torch.bfloat16
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  16%|█▌        | 47/290 [00:00<00:00, 456.54it/s]Loading weights:  32%|███▏      | 93/290 [00:00<00:00, 297.99it/s]Loading weights:  43%|████▎     | 126/290 [00:00<00:00, 293.21it/s]Loading weights:  54%|█████▍    | 157/290 [00:00<00:00, 237.00it/s]Loading weights:  63%|██████▎   | 183/290 [00:00<00:00, 242.70it/s]Loading weights:  72%|███████▏  | 209/290 [00:00<00:00, 244.81it/s]Loading weights:  83%|████████▎ | 240/290 [00:00<00:00, 262.93it/s]Loading weights:  92%|█████████▏| 268/290 [00:01<00:00, 259.99it/s]Loading weights: 100%|██████████| 290/290 [00:01<00:00, 264.49it/s]
+trainable params: 549,888
+[val step 0] template=E  overall=0.987  easy=1.000  medium=0.990  hard=0.970  format=1.000  (14.3s)
+step 1/225 reward 0.990 acc 0.990 kl 0.0000 len 66.9 trunc 0.00 zero-adv 0.92 (5s)
+step 4: all groups uniform, skipped
+step 10/225 reward 0.979 acc 0.979 kl 0.0002 len 64.4 trunc 0.00 zero-adv 0.88 (55s)
+step 12: all groups uniform, skipped
+step 16: all groups uniform, skipped
+step 17: all groups uniform, skipped
+step 18: all groups uniform, skipped
+step 20/225 reward 0.990 acc 0.990 kl 0.0007 len 55.5 trunc 0.00 zero-adv 0.92 (105s)
+[val step 25] template=E  overall=0.987  easy=1.000  medium=0.990  hard=0.970  format=1.000  (11.8s)
+  new best val 0.987 at step 25
+step 30/225 reward 0.995 acc 0.995 kl 0.0336 len 25.8 trunc 0.00 zero-adv 0.96 (172s)
+step 37: all groups uniform, skipped
+step 38: all groups uniform, skipped
+step 40: all groups uniform, skipped
+step 43: all groups uniform, skipped
+step 45: all groups uniform, skipped
+step 50: all groups uniform, skipped
+step 51: all groups uniform, skipped
+step 52: all groups uniform, skipped
+step 53: all groups uniform, skipped
+step 54: all groups uniform, skipped
+step 56: all groups uniform, skipped
+step 58: all groups uniform, skipped
+step 59: all groups uniform, skipped
+step 60: all groups uniform, skipped
+step 67: all groups uniform, skipped
+step 68: all groups uniform, skipped
+step 70/225 reward 0.995 acc 0.995 kl 0.0036 len 61.2 trunc 0.00 zero-adv 0.96 (373s)
+step 73: all groups uniform, skipped
+[val step 75] template=E  overall=0.987  easy=1.000  medium=0.990  hard=0.970  format=1.000  (12.0s)
+step 79: all groups uniform, skipped
+step 80/225 reward 0.990 acc 0.990 kl 0.0014 len 77.0 trunc 0.00 zero-adv 0.96 (433s)
+step 82: all groups uniform, skipped
+step 86: all groups uniform, skipped
+step 87: all groups uniform, skipped
+step 90: all groups uniform, skipped
+step 96: all groups uniform, skipped
+step 100/225 reward 0.943 acc 0.943 kl 0.0013 len 70.9 trunc 0.00 zero-adv 0.92 (535s)
+[val step 100] template=E  overall=0.990  easy=1.000  medium=0.990  hard=0.980  format=1.000  (12.1s)
+  new best val 0.990 at step 100
+step 103: all groups uniform, skipped
+step 105: all groups uniform, skipped
+step 108: all groups uniform, skipped
+step 110: all groups uniform, skipped
+step 113: all groups uniform, skipped
+step 116: all groups uniform, skipped
+step 118: all groups uniform, skipped
+step 120/225 reward 0.964 acc 0.964 kl 0.0013 len 61.4 trunc 0.00 zero-adv 0.88 (652s)
+step 125: all groups uniform, skipped
+step 126: all groups uniform, skipped
+step 130: all groups uniform, skipped
+step 133: all groups uniform, skipped
+step 135: all groups uniform, skipped
+step 140: all groups uniform, skipped
+step 147: all groups uniform, skipped
+step 148: all groups uniform, skipped
+step 150/225 reward 0.995 acc 0.995 kl 0.0005 len 81.6 trunc 0.12 zero-adv 0.96 (805s)
+[val step 150] template=E  overall=0.990  easy=1.000  medium=0.990  hard=0.980  format=1.000  (11.8s)
+step 152: all groups uniform, skipped
+step 155: all groups uniform, skipped
+step 159: all groups uniform, skipped
+step 160/225 reward 0.990 acc 0.990 kl 0.0016 len 82.2 trunc 0.06 zero-adv 0.92 (868s)
+step 161: all groups uniform, skipped
+step 162: all groups uniform, skipped
+step 166: all groups uniform, skipped
+step 170/225 reward 0.995 acc 0.995 kl 0.0003 len 65.4 trunc 0.00 zero-adv 0.96 (919s)
+step 174: all groups uniform, skipped
+step 175: all groups uniform, skipped
+step 178: all groups uniform, skipped
+step 180: all groups uniform, skipped
+step 181: all groups uniform, skipped
+step 182: all groups uniform, skipped
+step 184: all groups uniform, skipped
+step 186: all groups uniform, skipped
+step 188: all groups uniform, skipped
+step 190: all groups uniform, skipped
+step 193: all groups uniform, skipped
+step 194: all groups uniform, skipped
+step 199: all groups uniform, skipped
+step 200/225 reward 0.995 acc 0.995 kl 0.0011 len 38.9 trunc 0.00 zero-adv 0.96 (1065s)
+[val step 200] template=E  overall=0.987  easy=1.000  medium=0.990  hard=0.970  format=1.000  (11.2s)
+step 204: all groups uniform, skipped
+step 205: all groups uniform, skipped
+step 210/225 reward 0.984 acc 0.984 kl 0.0233 len 72.0 trunc 0.00 zero-adv 0.96 (1128s)
+step 214: all groups uniform, skipped
+step 216: all groups uniform, skipped
+step 217: all groups uniform, skipped
+step 220: all groups uniform, skipped
+step 224: all groups uniform, skipped
+[val step 225] template=E  overall=0.990  easy=1.000  medium=0.990  hard=0.980  format=1.000  (12.2s)
+training time: 1202s
+   ✗ [medium] 56 * 9 = 504 | pred=494 | 56 * 9 = 50 * 9 + 6 * 9 = 450 + 54 = 494 ⏎ FINAL: 494
+   ✗ [hard] 78 * 97 - 68 = 7498 | pred=7508 | 78 * 97 = 78 * 90 + 78 * 7 = 7020 + 546 = 7566 ⏎ 7566 - 68 = 7508 ⏎ FINAL: 7508
+   ✗ [hard] (73 - 30) * 7 = 301 | pred=291 | 73 - 30 = 43 ⏎ 43 * 7 = 43 * 7 = 291 ⏎ FINAL: 291
+DONE

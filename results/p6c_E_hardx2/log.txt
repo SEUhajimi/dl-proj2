@@ -1,0 +1,35 @@
+SFT CONFIG: {"template": "E", "samples_per_q": 8, "sample_temperature": 0.7, "sample_max_tokens": 128, "gen_batch": 48, "keep_per_q": 2, "prefer_steps": true, "rank": "steps", "repeat": {"hard": 2}, "sft_data": "/root/autodl-tmp/p2/runs/p4c_E_r3/sft_data.json", "sample_adapter": null, "lora_r": 1, "lora_alpha": 2, "lora_targets": ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"], "lr": 0.0002, "epochs": 2, "batch_size": 8, "warmup_steps": 10, "limit_q": null, "seed": 0}
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  13%|█▎        | 39/290 [00:00<00:00, 364.95it/s]Loading weights:  26%|██▌       | 76/290 [00:00<00:00, 258.18it/s]Loading weights:  36%|███▌      | 104/290 [00:00<00:00, 263.50it/s]Loading weights:  46%|████▌     | 132/290 [00:00<00:00, 265.26it/s]Loading weights:  55%|█████▌    | 160/290 [00:00<00:00, 259.90it/s]Loading weights:  65%|██████▌   | 189/290 [00:00<00:00, 268.38it/s]Loading weights:  75%|███████▍  | 217/290 [00:00<00:00, 266.85it/s]Loading weights:  84%|████████▍ | 244/290 [00:00<00:00, 218.77it/s]Loading weights:  96%|█████████▌| 277/290 [00:01<00:00, 247.35it/s]Loading weights: 100%|██████████| 290/290 [00:01<00:00, 265.51it/s]
+reusing 3283 examples from /root/autodl-tmp/p2/runs/p4c_E_r3/sft_data.json
+rejection sampling: 3283 examples, coverage (≥1 correct) {"easy": 1.0, "medium": 1.0, "hard": 0.97}, 0s
+   [easy] 66 - 41  ->  66 - 41 = 25 ⏎ FINAL: 25
+   [easy] 66 - 41  ->  66 - 41 = 25 ⏎  ⏎ FINAL: 25
+   [medium] 54 + 5 * 9  ->  54 + 5 * 9 = 54 + (5 * 9) = 54 + 45 = 99 ⏎ FINAL: 99
+   [medium] 54 + 5 * 9  ->  54 + 5 * 9 = 54 + 45 = 99 ⏎ FINAL: 99
+   [hard] 33 * 50 - 83  ->  33 * 50 - 83 = 33 * 50 - 83 = 1650 - 83 = 1567 ⏎ FINAL: 1567
+   [hard] 33 * 50 - 83  ->  33 * 50 - 83 = 33 * 50 - (83 * 1) = 1650 - 83 = 1567 ⏎ FINAL: 1567
+SFT trainable params: 549,888
+SFT examples after reweighting: 4247
+  sft step 1/1062 loss 0.1628
+  sft step 50/1062 loss 0.0527
+  sft step 100/1062 loss 0.0506
+  sft step 150/1062 loss 0.0392
+  sft step 200/1062 loss 0.0375
+  sft step 250/1062 loss 0.0552
+  sft step 300/1062 loss 0.0218
+  sft step 350/1062 loss 0.0482
+  sft step 400/1062 loss 0.0339
+  sft step 450/1062 loss 0.0329
+  sft step 500/1062 loss 0.0228
+  sft step 550/1062 loss 0.0288
+  sft step 600/1062 loss 0.0277
+  sft step 650/1062 loss 0.0275
+  sft step 700/1062 loss 0.0322
+  sft step 750/1062 loss 0.0370
+  sft step 800/1062 loss 0.0345
+  sft step 850/1062 loss 0.0264
+  sft step 900/1062 loss 0.0411
+  sft step 950/1062 loss 0.0285
+  sft step 1000/1062 loss 0.0429
+  sft step 1050/1062 loss 0.0425
+[SFT-only] template=E  overall=0.987  easy=1.000  medium=1.000  hard=0.960  format=1.000  (14.9s)

@@ -1,0 +1,2702 @@
+[
+ {
+  "id": "validation_0000",
+  "expression": "69 - 41",
+  "difficulty": "easy",
+  "answer": 28,
+  "pred": 28,
+  "correct": true,
+  "output": "FINAL: 28"
+ },
+ {
+  "id": "validation_0001",
+  "expression": "17 * 9",
+  "difficulty": "medium",
+  "answer": 153,
+  "pred": 153,
+  "correct": true,
+  "output": "FINAL: 153"
+ },
+ {
+  "id": "validation_0002",
+  "expression": "79 - 78",
+  "difficulty": "easy",
+  "answer": 1,
+  "pred": 1,
+  "correct": true,
+  "output": "FINAL: 1"
+ },
+ {
+  "id": "validation_0003",
+  "expression": "66 * 78 - 26",
+  "difficulty": "hard",
+  "answer": 5122,
+  "pred": 5022,
+  "correct": false,
+  "output": "FINAL: 5022"
+ },
+ {
+  "id": "validation_0004",
+  "expression": "50 + 8 * 9",
+  "difficulty": "medium",
+  "answer": 122,
+  "pred": 58,
+  "correct": false,
+  "output": "FINAL: 58"
+ },
+ {
+  "id": "validation_0005",
+  "expression": "31 + 89",
+  "difficulty": "easy",
+  "answer": 120,
+  "pred": 120,
+  "correct": true,
+  "output": "FINAL: 120"
+ },
+ {
+  "id": "validation_0006",
+  "expression": "(75 - 23) * 7",
+  "difficulty": "hard",
+  "answer": 364,
+  "pred": 920,
+  "correct": false,
+  "output": "FINAL: 920"
+ },
+ {
+  "id": "validation_0007",
+  "expression": "25 + 47",
+  "difficulty": "easy",
+  "answer": 72,
+  "pred": 72,
+  "correct": true,
+  "output": "FINAL: 72"
+ },
+ {
+  "id": "validation_0008",
+  "expression": "22 + 45",
+  "difficulty": "easy",
+  "answer": 67,
+  "pred": 67,
+  "correct": true,
+  "output": "FINAL: 67"
+ },
+ {
+  "id": "validation_0009",
+  "expression": "39 * 64 - 29",
+  "difficulty": "hard",
+  "answer": 2467,
+  "pred": 2400,
+  "correct": false,
+  "output": "FINAL: 2400"
+ },
+ {
+  "id": "validation_0010",
+  "expression": "42 * 7",
+  "difficulty": "medium",
+  "answer": 294,
+  "pred": 294,
+  "correct": true,
+  "output": "FINAL: 294"
+ },
+ {
+  "id": "validation_0011",
+  "expression": "86 + 5 * 7",
+  "difficulty": "medium",
+  "answer": 121,
+  "pred": null,
+  "correct": false,
+  "output": "FINAL: 86 + 5 * 7 = 86 + 35 = 121"
+ },
+ {
+  "id": "validation_0012",
+  "expression": "24 * 3",
+  "difficulty": "medium",
+  "answer": 72,
+  "pred": 72,
+  "correct": true,
+  "output": "FINAL: 72"
+ },
+ {
+  "id": "validation_0013",
+  "expression": "49 + 2 * 4",
+  "difficulty": "medium",
+  "answer": 57,
+  "pred": 53,
+  "correct": false,
+  "output": "FINAL: 53"
+ },
+ {
+  "id": "validation_0014",
+  "expression": "(99 - 42) * 8",
+  "difficulty": "hard",
+  "answer": 456,
+  "pred": 288,
+  "correct": false,
+  "output": "FINAL: 288"
+ },
+ {
+  "id": "validation_0015",
+  "expression": "45 * 2",
+  "difficulty": "medium",
+  "answer": 90,
+  "pred": 90,
+  "correct": true,
+  "output": "FINAL: 90"
+ },
+ {
+  "id": "validation_0016",
+  "expression": "15 * 8",
+  "difficulty": "medium",
+  "answer": 120,
+  "pred": 120,
+  "correct": true,
+  "output": "FINAL: 120"
+ },
+ {
+  "id": "validation_0017",
+  "expression": "46 + 83",
+  "difficulty": "easy",
+  "answer": 129,
+  "pred": 129,
+  "correct": true,
+  "output": "FINAL: 129"
+ },
+ {
+  "id": "validation_0018",
+  "expression": "(75 - 57) * 5",
+  "difficulty": "hard",
+  "answer": 90,
+  "pred": 120,
+  "correct": false,
+  "output": "FINAL: 120"
+ },
+ {
+  "id": "validation_0019",
+  "expression": "73 + 3 * 6",
+  "difficulty": "medium",
+  "answer": 91,
+  "pred": null,
+  "correct": false,
+  "output": "FINAL: 73 + 3 * 6 = 75"
+ },
+ {
+  "id": "validation_0020",
+  "expression": "72 * 85 - 44",
+  "difficulty": "hard",
+  "answer": 6076,
+  "pred": 6240,
+  "correct": false,
+  "output": "FINAL: 6240"
+ },
+ {
+  "id": "validation_0021",
+  "expression": "(89 - 18) * 6",
+  "difficulty": "hard",
+  "answer": 426,
+  "pred": 780,
+  "correct": false,
+  "output": "FINAL: 780"
+ },
+ {
+  "id": "validation_0022",
+  "expression": "85 + 94",
+  "difficulty": "easy",
+  "answer": 179,
+  "pred": 179,
+  "correct": true,
+  "output": "FINAL: 179"
+ },
+ {
+  "id": "validation_0023",
+  "expression": "84 - 13",
+  "difficulty": "easy",
+  "answer": 71,
+  "pred": 71,
+  "correct": true,
+  "output": "FINAL: 71"
+ },
+ {
+  "id": "validation_0024",
+  "expression": "(65 - 19) * 9",
+  "difficulty": "hard",
+  "answer": 414,
+  "pred": 600,
+  "correct": false,
+  "output": "FINAL: 600"
+ },
+ {
+  "id": "validation_0025",
+  "expression": "22 + 5 * 6",
+  "difficulty": "medium",
+  "answer": 52,
+  "pred": 32,
+  "correct": false,
+  "output": "FINAL: 32"
+ },
+ {
+  "id": "validation_0026",
+  "expression": "39 + 65",
+  "difficulty": "easy",
+  "answer": 104,
+  "pred": 104,
+  "correct": true,
+  "output": "FINAL: 104"
+ },
+ {
+  "id": "validation_0027",
+  "expression": "(65 - 33) * 5",
+  "difficulty": "hard",
+  "answer": 160,
+  "pred": 420,
+  "correct": false,
+  "output": "FINAL: 420"
+ },
+ {
+  "id": "validation_0028",
+  "expression": "92 * 3",
+  "difficulty": "medium",
+  "answer": 276,
+  "pred": 276,
+  "correct": true,
+  "output": "FINAL: 276"
+ },
+ {
+  "id": "validation_0029",
+  "expression": "75 + 3 * 5",
+  "difficulty": "medium",
+  "answer": 90,
+  "pred": 80,
+  "correct": false,
+  "output": "FINAL: 80"
+ },
+ {
+  "id": "validation_0030",
+  "expression": "44 + 76",
+  "difficulty": "easy",
+  "answer": 120,
+  "pred": 120,
+  "correct": true,
+  "output": "FINAL: 120"
+ },
+ {
+  "id": "validation_0031",
+  "expression": "(36 - 15) * 8",
+  "difficulty": "hard",
+  "answer": 168,
+  "pred": 480,
+  "correct": false,
+  "output": "FINAL: 480"
+ },
+ {
+  "id": "validation_0032",
+  "expression": "(99 - 52) * 7",
+  "difficulty": "hard",
+  "answer": 329,
+  "pred": 200,
+  "correct": false,
+  "output": "FINAL: 200"
+ },
+ {
+  "id": "validation_0033",
+  "expression": "(93 - 93) * 9",
+  "difficulty": "hard",
+  "answer": 0,
+  "pred": 0,
+  "correct": true,
+  "output": "FINAL: 0"
+ },
+ {
+  "id": "validation_0034",
+  "expression": "68 + 4 * 8",
+  "difficulty": "medium",
+  "answer": 100,
+  "pred": null,
+  "correct": false,
+  "output": "FINAL: 68 + 4 * 8 = 68 + 32 = 100"
+ },
+ {
+  "id": "validation_0035",
+  "expression": "32 * 2",
+  "difficulty": "medium",
+  "answer": 64,
+  "pred": 64,
+  "correct": true,
+  "output": "FINAL: 64"
+ },
+ {
+  "id": "validation_0036",
+  "expression": "46 - 38",
+  "difficulty": "easy",
+  "answer": 8,
+  "pred": 8,
+  "correct": true,
+  "output": "FINAL: 8"
+ },
+ {
+  "id": "validation_0037",
+  "expression": "33 * 9",
+  "difficulty": "medium",
+  "answer": 297,
+  "pred": 297,
+  "correct": true,
+  "output": "FINAL: 297"
+ },
+ {
+  "id": "validation_0038",
+  "expression": "79 + 87",
+  "difficulty": "easy",
+  "answer": 166,
+  "pred": 166,
+  "correct": true,
+  "output": "FINAL: 166"
+ },
+ {
+  "id": "validation_0039",
+  "expression": "18 * 75 - 86",
+  "difficulty": "hard",
+  "answer": 1264,
+  "pred": 1290,
+  "correct": false,
+  "output": "FINAL: 1290"
+ },
+ {
+  "id": "validation_0040",
+  "expression": "13 * 67 - 84",
+  "difficulty": "hard",
+  "answer": 787,
+  "pred": 902,
+  "correct": false,
+  "output": "FINAL: 902"
+ },
+ {
+  "id": "validation_0041",
+  "expression": "96 + 3 * 3",
+  "difficulty": "medium",
+  "answer": 105,
+  "pred": 101,
+  "correct": false,
+  "output": "FINAL: 101"
+ },
+ {
+  "id": "validation_0042",
+  "expression": "16 * 61 - 38",
+  "difficulty": "hard",
+  "answer": 938,
+  "pred": 1000,
+  "correct": false,
+  "output": "FINAL: 1000"
+ },
+ {
+  "id": "validation_0043",
+  "expression": "65 + 97",
+  "difficulty": "easy",
+  "answer": 162,
+  "pred": 162,
+  "correct": true,
+  "output": "FINAL: 162"
+ },
+ {
+  "id": "validation_0044",
+  "expression": "88 * 2",
+  "difficulty": "medium",
+  "answer": 176,
+  "pred": 176,
+  "correct": true,
+  "output": "FINAL: 176"
+ },
+ {
+  "id": "validation_0045",
+  "expression": "11 * 49 - 65",
+  "difficulty": "hard",
+  "answer": 474,
+  "pred": 541,
+  "correct": false,
+  "output": "FINAL: 541"
+ },
+ {
+  "id": "validation_0046",
+  "expression": "40 * 95 - 50",
+  "difficulty": "hard",
+  "answer": 3750,
+  "pred": 3400,
+  "correct": false,
+  "output": "FINAL: 3400"
+ },
+ {
+  "id": "validation_0047",
+  "expression": "43 * 8",
+  "difficulty": "medium",
+  "answer": 344,
+  "pred": 344,
+  "correct": true,
+  "output": "FINAL: 344"
+ },
+ {
+  "id": "validation_0048",
+  "expression": "13 * 8",
+  "difficulty": "medium",
+  "answer": 104,
+  "pred": 104,
+  "correct": true,
+  "output": "FINAL: 104"
+ },
+ {
+  "id": "validation_0049",
+  "expression": "98 + 5 * 9",
+  "difficulty": "medium",
+  "answer": 143,
+  "pred": 103,
+  "correct": false,
+  "output": "FINAL: 103"
+ },
+ {
+  "id": "validation_0050",
+  "expression": "70 + 5 * 8",
+  "difficulty": "medium",
+  "answer": 110,
+  "pred": null,
+  "correct": false,
+  "output": "FINAL: 70 + 5 * 8 = 70 + 40 = 110"
+ },
+ {
+  "id": "validation_0051",
+  "expression": "47 + 77",
+  "difficulty": "easy",
+  "answer": 124,
+  "pred": 124,
+  "correct": true,
+  "output": "FINAL: 124"
+ },
+ {
+  "id": "validation_0052",
+  "expression": "57 + 69",
+  "difficulty": "easy",
+  "answer": 126,
+  "pred": 126,
+  "correct": true,
+  "output": "FINAL: 126"
+ },
+ {
+  "id": "validation_0053",
+  "expression": "40 * 5",
+  "difficulty": "medium",
+  "answer": 200,
+  "pred": 200,
+  "correct": true,
+  "output": "FINAL: 200"
+ },
+ {
+  "id": "validation_0054",
+  "expression": "26 * 2",
+  "difficulty": "medium",
+  "answer": 52,
+  "pred": 52,
+  "correct": true,
+  "output": "FINAL: 52"
+ },
+ {
+  "id": "validation_0055",
+  "expression": "(82 - 62) * 8",
+  "difficulty": "hard",
+  "answer": 160,
+  "pred": 800,
+  "correct": false,
+  "output": "FINAL: 800"
+ },
+ {
+  "id": "validation_0056",
+  "expression": "59 - 15",
+  "difficulty": "easy",
+  "answer": 44,
+  "pred": 44,
+  "correct": true,
+  "output": "FINAL: 44"
+ },
+ {
+  "id": "validation_0057",
+  "expression": "28 * 7",
+  "difficulty": "medium",
+  "answer": 196,
+  "pred": null,
+  "correct": false,
+  "output": "FINAL: 28 * 7 = 196"
+ },
+ {
+  "id": "validation_0058",
+  "expression": "39 * 6",
+  "difficulty": "medium",
+  "answer": 234,
+  "pred": 234,
+  "correct": true,
+  "output": "FINAL: 234"
+ },
+ {
+  "id": "validation_0059",
+  "expression": "40 + 3 * 6",
+  "difficulty": "medium",
+  "answer": 58,
+  "pred": 43,
+  "correct": false,
+  "output": "FINAL: 43"
+ },
+ {
+  "id": "validation_0060",
+  "expression": "44 * 8",
+  "difficulty": "medium",
+  "answer": 352,
+  "pred": 352,
+  "correct": true,
+  "output": "FINAL: 352"
+ },
+ {
+  "id": "validation_0061",
+  "expression": "(72 - 58) * 5",
+  "difficulty": "hard",
+  "answer": 70,
+  "pred": 100,
+  "correct": false,
+  "output": "FINAL: 100"
+ },
+ {
+  "id": "validation_0062",
+  "expression": "37 + 99",
+  "difficulty": "easy",
+  "answer": 136,
+  "pred": 136,
+  "correct": true,
+  "output": "FINAL: 136"
+ },
+ {
+  "id": "validation_0063",
+  "expression": "28 - 18",
+  "difficulty": "easy",
+  "answer": 10,
+  "pred": 10,
+  "correct": true,
+  "output": "FINAL: 10"
+ },
+ {
+  "id": "validation_0064",
+  "expression": "58 + 2 * 5",
+  "difficulty": "medium",
+  "answer": 68,
+  "pred": 64,
+  "correct": false,
+  "output": "FINAL: 64"
+ },
+ {
+  "id": "validation_0065",
+  "expression": "63 * 73 - 16",
+  "difficulty": "hard",
+  "answer": 4583,
+  "pred": 4539,
+  "correct": false,
+  "output": "FINAL: 4539"
+ },
+ {
+  "id": "validation_0066",
+  "expression": "56 * 78 - 25",
+  "difficulty": "hard",
+  "answer": 4343,
+  "pred": 4288,
+  "correct": false,
+  "output": "FINAL: 4288"
+ },
+ {
+  "id": "validation_0067",
+  "expression": "(84 - 11) * 4",
+  "difficulty": "hard",
+  "answer": 292,
+  "pred": 320,
+  "correct": false,
+  "output": "FINAL: 320"
+ },
+ {
+  "id": "validation_0068",
+  "expression": "27 * 56 - 19",
+  "difficulty": "hard",
+  "answer": 1493,
+  "pred": 1559,
+  "correct": false,
+  "output": "FINAL: 1559"
+ },
+ {
+  "id": "validation_0069",
+  "expression": "(66 - 41) * 5",
+  "difficulty": "hard",
+  "answer": 125,
+  "pred": 100,
+  "correct": false,
+  "output": "FINAL: 100"
+ },
+ {
+  "id": "validation_0070",
+  "expression": "84 - 57",
+  "difficulty": "easy",
+  "answer": 27,
+  "pred": 27,
+  "correct": true,
+  "output": "FINAL: 27"
+ },
+ {
+  "id": "validation_0071",
+  "expression": "11 * 46 - 93",
+  "difficulty": "hard",
+  "answer": 413,
+  "pred": 503,
+  "correct": false,
+  "output": "FINAL: 503"
+ },
+ {
+  "id": "validation_0072",
+  "expression": "31 * 9",
+  "difficulty": "medium",
+  "answer": 279,
+  "pred": 279,
+  "correct": true,
+  "output": "FINAL: 279"
+ },
+ {
+  "id": "validation_0073",
+  "expression": "(77 - 60) * 9",
+  "difficulty": "hard",
+  "answer": 153,
+  "pred": 1290,
+  "correct": false,
+  "output": "FINAL: 1290"
+ },
+ {
+  "id": "validation_0074",
+  "expression": "60 - 38",
+  "difficulty": "easy",
+  "answer": 22,
+  "pred": 22,
+  "correct": true,
+  "output": "FINAL: 22"
+ },
+ {
+  "id": "validation_0075",
+  "expression": "21 * 7",
+  "difficulty": "medium",
+  "answer": 147,
+  "pred": 147,
+  "correct": true,
+  "output": "FINAL: 147"
+ },
+ {
+  "id": "validation_0076",
+  "expression": "46 - 31",
+  "difficulty": "easy",
+  "answer": 15,
+  "pred": 15,
+  "correct": true,
+  "output": "FINAL: 15"
+ },
+ {
+  "id": "validation_0077",
+  "expression": "62 - 50",
+  "difficulty": "easy",
+  "answer": 12,
+  "pred": 22,
+  "correct": false,
+  "output": "FINAL: 22"
+ },
+ {
+  "id": "validation_0078",
+  "expression": "(75 - 54) * 2",
+  "difficulty": "hard",
+  "answer": 42,
+  "pred": 450,
+  "correct": false,
+  "output": "FINAL: 450"
+ },
+ {
+  "id": "validation_0079",
+  "expression": "12 + 74",
+  "difficulty": "easy",
+  "answer": 86,
+  "pred": 86,
+  "correct": true,
+  "output": "FINAL: 86"
+ },
+ {
+  "id": "validation_0080",
+  "expression": "16 + 4 * 5",
+  "difficulty": "medium",
+  "answer": 36,
+  "pred": 24,
+  "correct": false,
+  "output": "FINAL: 24"
+ },
+ {
+  "id": "validation_0081",
+  "expression": "70 - 68",
+  "difficulty": "easy",
+  "answer": 2,
+  "pred": 2,
+  "correct": true,
+  "output": "FINAL: 2"
+ },
+ {
+  "id": "validation_0082",
+  "expression": "45 - 30",
+  "difficulty": "easy",
+  "answer": 15,
+  "pred": 15,
+  "correct": true,
+  "output": "FINAL: 15"
+ },
+ {
+  "id": "validation_0083",
+  "expression": "36 * 81 - 62",
+  "difficulty": "hard",
+  "answer": 2854,
+  "pred": 288,
+  "correct": false,
+  "output": "FINAL: 288"
+ },
+ {
+  "id": "validation_0084",
+  "expression": "45 + 88",
+  "difficulty": "easy",
+  "answer": 133,
+  "pred": 133,
+  "correct": true,
+  "output": "FINAL: 133"
+ },
+ {
+  "id": "validation_0085",
+  "expression": "17 + 67",
+  "difficulty": "easy",
+  "answer": 84,
+  "pred": 84,
+  "correct": true,
+  "output": "FINAL: 84"
+ },
+ {
+  "id": "validation_0086",
+  "expression": "40 + 92",
+  "difficulty": "easy",
+  "answer": 132,
+  "pred": 132,
+  "correct": true,
+  "output": "FINAL: 132"
+ },
+ {
+  "id": "validation_0087",
+  "expression": "28 + 59",
+  "difficulty": "easy",
+  "answer": 87,
+  "pred": 87,
+  "correct": true,
+  "output": "FINAL: 87"
+ },
+ {
+  "id": "validation_0088",
+  "expression": "65 + 2 * 9",
+  "difficulty": "medium",
+  "answer": 83,
+  "pred": 79,
+  "correct": false,
+  "output": "FINAL: 79"
+ },
+ {
+  "id": "validation_0089",
+  "expression": "97 - 40",
+  "difficulty": "easy",
+  "answer": 57,
+  "pred": 57,
+  "correct": true,
+  "output": "FINAL: 57"
+ },
+ {
+  "id": "validation_0090",
+  "expression": "(90 - 36) * 8",
+  "difficulty": "hard",
+  "answer": 432,
+  "pred": 216,
+  "correct": false,
+  "output": "FINAL: 216"
+ },
+ {
+  "id": "validation_0091",
+  "expression": "43 - 39",
+  "difficulty": "easy",
+  "answer": 4,
+  "pred": 4,
+  "correct": true,
+  "output": "FINAL: 4"
+ },
+ {
+  "id": "validation_0092",
+  "expression": "90 + 3 * 9",
+  "difficulty": "medium",
+  "answer": 117,
+  "pred": 93,
+  "correct": false,
+  "output": "FINAL: 93"
+ },
+ {
+  "id": "validation_0093",
+  "expression": "15 + 37",
+  "difficulty": "easy",
+  "answer": 52,
+  "pred": 52,
+  "correct": true,
+  "output": "FINAL: 52"
+ },
+ {
+  "id": "validation_0094",
+  "expression": "31 + 54",
+  "difficulty": "easy",
+  "answer": 85,
+  "pred": 85,
+  "correct": true,
+  "output": "FINAL: 85"
+ },
+ {
+  "id": "validation_0095",
+  "expression": "57 * 79 - 22",
+  "difficulty": "hard",
+  "answer": 4481,
+  "pred": 4053,
+  "correct": false,
+  "output": "FINAL: 4053"
+ },
+ {
+  "id": "validation_0096",
+  "expression": "57 + 95",
+  "difficulty": "easy",
+  "answer": 152,
+  "pred": 152,
+  "correct": true,
+  "output": "FINAL: 152"
+ },
+ {
+  "id": "validation_0097",
+  "expression": "30 * 37 - 71",
+  "difficulty": "hard",
+  "answer": 1039,
+  "pred": 1239,
+  "correct": false,
+  "output": "FINAL: 1239"
+ },
+ {
+  "id": "validation_0098",
+  "expression": "31 + 48",
+  "difficulty": "easy",
+  "answer": 79,
+  "pred": 79,
+  "correct": true,
+  "output": "FINAL: 79"
+ },
+ {
+  "id": "validation_0099",
+  "expression": "87 + 94",
+  "difficulty": "easy",
+  "answer": 181,
+  "pred": 181,
+  "correct": true,
+  "output": "FINAL: 181"
+ },
+ {
+  "id": "validation_0100",
+  "expression": "45 * 4",
+  "difficulty": "medium",
+  "answer": 180,
+  "pred": 180,
+  "correct": true,
+  "output": "FINAL: 180"
+ },
+ {
+  "id": "validation_0101",
+  "expression": "39 + 80",
+  "difficulty": "easy",
+  "answer": 119,
+  "pred": 119,
+  "correct": true,
+  "output": "FINAL: 119"
+ },
+ {
+  "id": "validation_0102",
+  "expression": "52 + 6 * 8",
+  "difficulty": "medium",
+  "answer": 100,
+  "pred": null,
+  "correct": false,
+  "output": "FINAL: 52 + 6 * 8 = 60"
+ },
+ {
+  "id": "validation_0103",
+  "expression": "72 + 3 * 7",
+  "difficulty": "medium",
+  "answer": 93,
+  "pred": null,
+  "correct": false,
+  "output": "FINAL: 72 + 3 * 7 = 75"
+ },
+ {
+  "id": "validation_0104",
+  "expression": "(86 - 29) * 8",
+  "difficulty": "hard",
+  "answer": 456,
+  "pred": 1120,
+  "correct": false,
+  "output": "FINAL: 1120"
+ },
+ {
+  "id": "validation_0105",
+  "expression": "79 * 9",
+  "difficulty": "medium",
+  "answer": 711,
+  "pred": 731,
+  "correct": false,
+  "output": "FINAL: 731"
+ },
+ {
+  "id": "validation_0106",
+  "expression": "21 * 62 - 88",
+  "difficulty": "hard",
+  "answer": 1214,
+  "pred": 1380,
+  "correct": false,
+  "output": "FINAL: 1380"
+ },
+ {
+  "id": "validation_0107",
+  "expression": "(53 - 34) * 8",
+  "difficulty": "hard",
+  "answer": 152,
+  "pred": 100,
+  "correct": false,
+  "output": "FINAL: 100"
+ },
+ {
+  "id": "validation_0108",
+  "expression": "78 * 97 - 68",
+  "difficulty": "hard",
+  "answer": 7498,
+  "pred": 7209,
+  "correct": false,
+  "output": "FINAL: 7209"
+ },
+ {
+  "id": "validation_0109",
+  "expression": "(65 - 38) * 5",
+  "difficulty": "hard",
+  "answer": 135,
+  "pred": null,
+  "correct": false,
+  "output": "FINAL: 65 - 38 = 27\n65 - 38 = 27\n27 * 5 = 135"
+ },
+ {
+  "id": "validation_0110",
+  "expression": "83 - 81",
+  "difficulty": "easy",
+  "answer": 2,
+  "pred": 2,
+  "correct": true,
+  "output": "FINAL: 2"
+ },
+ {
+  "id": "validation_0111",
+  "expression": "11 * 34 - 27",
+  "difficulty": "hard",
+  "answer": 347,
+  "pred": 403,
+  "correct": false,
+  "output": "FINAL: 403"
+ },
+ {
+  "id": "validation_0112",
+  "expression": "(65 - 20) * 2",
+  "difficulty": "hard",
+  "answer": 90,
+  "pred": 80,
+  "correct": false,
+  "output": "FINAL: 80"
+ },
+ {
+  "id": "validation_0113",
+  "expression": "(44 - 10) * 6",
+  "difficulty": "hard",
+  "answer": 204,
+  "pred": 240,
+  "correct": false,
+  "output": "FINAL: 240"
+ },
+ {
+  "id": "validation_0114",
+  "expression": "(65 - 45) * 8",
+  "difficulty": "hard",
+  "answer": 160,
+  "pred": 280,
+  "correct": false,
+  "output": "FINAL: 280"
+ },
+ {
+  "id": "validation_0115",
+  "expression": "49 + 75",
+  "difficulty": "easy",
+  "answer": 124,
+  "pred": 124,
+  "correct": true,
+  "output": "FINAL: 124"
+ },
+ {
+  "id": "validation_0116",
+  "expression": "68 + 2 * 5",
+  "difficulty": "medium",
+  "answer": 78,
+  "pred": 74,
+  "correct": false,
+  "output": "FINAL: 74"
+ },
+ {
+  "id": "validation_0117",
+  "expression": "94 + 3 * 7",
+  "difficulty": "medium",
+  "answer": 115,
+  "pred": 101,
+  "correct": false,
+  "output": "FINAL: 101"
+ },
+ {
+  "id": "validation_0118",
+  "expression": "51 + 5 * 8",
+  "difficulty": "medium",
+  "answer": 91,
+  "pred": null,
+  "correct": false,
+  "output": "FINAL: 51 + 5 * 8 = 53"
+ },
+ {
+  "id": "validation_0119",
+  "expression": "(67 - 45) * 8",
+  "difficulty": "hard",
+  "answer": 176,
+  "pred": 1200,
+  "correct": false,
+  "output": "FINAL: 1200"
+ },
+ {
+  "id": "validation_0120",
+  "expression": "13 * 35 - 31",
+  "difficulty": "hard",
+  "answer": 424,
+  "pred": 450,
+  "correct": false,
+  "output": "FINAL: 450"
+ },
+ {
+  "id": "validation_0121",
+  "expression": "33 + 42",
+  "difficulty": "easy",
+  "answer": 75,
+  "pred": 75,
+  "correct": true,
+  "output": "FINAL: 75"
+ },
+ {
+  "id": "validation_0122",
+  "expression": "38 * 8",
+  "difficulty": "medium",
+  "answer": 304,
+  "pred": 304,
+  "correct": true,
+  "output": "FINAL: 304"
+ },
+ {
+  "id": "validation_0123",
+  "expression": "35 * 9",
+  "difficulty": "medium",
+  "answer": 315,
+  "pred": 315,
+  "correct": true,
+  "output": "FINAL: 315"
+ },
+ {
+  "id": "validation_0124",
+  "expression": "(48 - 14) * 7",
+  "difficulty": "hard",
+  "answer": 238,
+  "pred": 384,
+  "correct": false,
+  "output": "FINAL: 384"
+ },
+ {
+  "id": "validation_0125",
+  "expression": "71 - 47",
+  "difficulty": "easy",
+  "answer": 24,
+  "pred": 24,
+  "correct": true,
+  "output": "FINAL: 24"
+ },
+ {
+  "id": "validation_0126",
+  "expression": "35 * 92 - 56",
+  "difficulty": "hard",
+  "answer": 3164,
+  "pred": 3220,
+  "correct": false,
+  "output": "FINAL: 3220"
+ },
+ {
+  "id": "validation_0127",
+  "expression": "61 * 68 - 36",
+  "difficulty": "hard",
+  "answer": 4112,
+  "pred": 4188,
+  "correct": false,
+  "output": "FINAL: 4188"
+ },
+ {
+  "id": "validation_0128",
+  "expression": "11 - 11",
+  "difficulty": "easy",
+  "answer": 0,
+  "pred": 0,
+  "correct": true,
+  "output": "FINAL: 0"
+ },
+ {
+  "id": "validation_0129",
+  "expression": "34 + 86",
+  "difficulty": "easy",
+  "answer": 120,
+  "pred": 120,
+  "correct": true,
+  "output": "FINAL: 120"
+ },
+ {
+  "id": "validation_0130",
+  "expression": "83 * 98 - 18",
+  "difficulty": "hard",
+  "answer": 8116,
+  "pred": null,
+  "correct": false,
+  "output": "FINAL: 83 * 98 - 18 = 8300 - 18 = 8282"
+ },
+ {
+  "id": "validation_0131",
+  "expression": "35 * 44 - 34",
+  "difficulty": "hard",
+  "answer": 1506,
+  "pred": 140,
+  "correct": false,
+  "output": "FINAL: 140"
+ },
+ {
+  "id": "validation_0132",
+  "expression": "85 + 86",
+  "difficulty": "easy",
+  "answer": 171,
+  "pred": 171,
+  "correct": true,
+  "output": "FINAL: 171"
+ },
+ {
+  "id": "validation_0133",
+  "expression": "66 * 3",
+  "difficulty": "medium",
+  "answer": 198,
+  "pred": 198,
+  "correct": true,
+  "output": "FINAL: 198"
+ },
+ {
+  "id": "validation_0134",
+  "expression": "69 + 74",
+  "difficulty": "easy",
+  "answer": 143,
+  "pred": 143,
+  "correct": true,
+  "output": "FINAL: 143"
+ },
+ {
+  "id": "validation_0135",
+  "expression": "73 * 9",
+  "difficulty": "medium",
+  "answer": 657,
+  "pred": 677,
+  "correct": false,
+  "output": "FINAL: 677"
+ },
+ {
+  "id": "validation_0136",
+  "expression": "38 * 7",
+  "difficulty": "medium",
+  "answer": 266,
+  "pred": 266,
+  "correct": true,
+  "output": "FINAL: 266"
+ },
+ {
+  "id": "validation_0137",
+  "expression": "36 * 82 - 50",
+  "difficulty": "hard",
+  "answer": 2902,
+  "pred": 2880,
+  "correct": false,
+  "output": "FINAL: 2880"
+ },
+ {
+  "id": "validation_0138",
+  "expression": "81 * 5",
+  "difficulty": "medium",
+  "answer": 405,
+  "pred": 405,
+  "correct": true,
+  "output": "FINAL: 405"
+ },
+ {
+  "id": "validation_0139",
+  "expression": "40 + 4 * 9",
+  "difficulty": "medium",
+  "answer": 76,
+  "pred": 54,
+  "correct": false,
+  "output": "FINAL: 54"
+ },
+ {
+  "id": "validation_0140",
+  "expression": "76 - 37",
+  "difficulty": "easy",
+  "answer": 39,
+  "pred": 39,
+  "correct": true,
+  "output": "FINAL: 39"
+ },
+ {
+  "id": "validation_0141",
+  "expression": "67 * 78 - 39",
+  "difficulty": "hard",
+  "answer": 5187,
+  "pred": 5009,
+  "correct": false,
+  "output": "FINAL: 5009"
+ },
+ {
+  "id": "validation_0142",
+  "expression": "59 * 6",
+  "difficulty": "medium",
+  "answer": 354,
+  "pred": 354,
+  "correct": true,
+  "output": "FINAL: 354"
+ },
+ {
+  "id": "validation_0143",
+  "expression": "33 * 75 - 88",
+  "difficulty": "hard",
+  "answer": 2387,
+  "pred": 2550,
+  "correct": false,
+  "output": "FINAL: 2550"
+ },
+ {
+  "id": "validation_0144",
+  "expression": "(99 - 62) * 3",
+  "difficulty": "hard",
+  "answer": 111,
+  "pred": 150,
+  "correct": false,
+  "output": "FINAL: 150"
+ },
+ {
+  "id": "validation_0145",
+  "expression": "50 + 2 * 2",
+  "difficulty": "medium",
+  "answer": 54,
+  "pred": 52,
+  "correct": false,
+  "output": "FINAL: 52"
+ },
+ {
+  "id": "validation_0146",
+  "expression": "90 * 8",
+  "difficulty": "medium",
+  "answer": 720,
+  "pred": 720,
+  "correct": true,
+  "output": "FINAL: 720"
+ },
+ {
+  "id": "validation_0147",
+  "expression": "77 + 5 * 6",
+  "difficulty": "medium",
+  "answer": 107,
+  "pred": 89,
+  "correct": false,
+  "output": "FINAL: 89"
+ },
+ {
+  "id": "validation_0148",
+  "expression": "31 + 91",
+  "difficulty": "easy",
+  "answer": 122,
+  "pred": 122,
+  "correct": true,
+  "output": "FINAL: 122"
+ },
+ {
+  "id": "validation_0149",
+  "expression": "80 + 6 * 9",
+  "difficulty": "medium",
+  "answer": 134,
+  "pred": null,
+  "correct": false,
+  "output": "FINAL: 80 + 6 * 9 = 84"
+ },
+ {
+  "id": "validation_0150",
+  "expression": "(88 - 42) * 8",
+  "difficulty": "hard",
+  "answer": 368,
+  "pred": 288,
+  "correct": false,
+  "output": "FINAL: 288"
+ },
+ {
+  "id": "validation_0151",
+  "expression": "71 + 9 * 9",
+  "difficulty": "medium",
+  "answer": 152,
+  "pred": 80,
+  "correct": false,
+  "output": "FINAL: 80"
+ },
+ {
+  "id": "validation_0152",
+  "expression": "49 + 95",
+  "difficulty": "easy",
+  "answer": 144,
+  "pred": 144,
+  "correct": true,
+  "output": "FINAL: 144"
+ },
+ {
+  "id": "validation_0153",
+  "expression": "27 + 5 * 6",
+  "difficulty": "medium",
+  "answer": 57,
+  "pred": 39,
+  "correct": false,
+  "output": "FINAL: 39"
+ },
+ {
+  "id": "validation_0154",
+  "expression": "49 * 50 - 73",
+  "difficulty": "hard",
+  "answer": 2377,
+  "pred": 225,
+  "correct": false,
+  "output": "FINAL: 225"
+ },
+ {
+  "id": "validation_0155",
+  "expression": "35 * 66 - 69",
+  "difficulty": "hard",
+  "answer": 2241,
+  "pred": 2430,
+  "correct": false,
+  "output": "FINAL: 2430"
+ },
+ {
+  "id": "validation_0156",
+  "expression": "31 * 67 - 32",
+  "difficulty": "hard",
+  "answer": 2045,
+  "pred": 205,
+  "correct": false,
+  "output": "FINAL: 205"
+ },
+ {
+  "id": "validation_0157",
+  "expression": "47 * 76 - 57",
+  "difficulty": "hard",
+  "answer": 3515,
+  "pred": 3539,
+  "correct": false,
+  "output": "FINAL: 3539"
+ },
+ {
+  "id": "validation_0158",
+  "expression": "81 + 9 * 9",
+  "difficulty": "medium",
+  "answer": 162,
+  "pred": 90,
+  "correct": false,
+  "output": "FINAL: 90"
+ },
+ {
+  "id": "validation_0159",
+  "expression": "81 + 6 * 8",
+  "difficulty": "medium",
+  "answer": 129,
+  "pred": null,
+  "correct": false,
+  "output": "FINAL: 81 + 6 * 8 = 81 + 48 = 129"
+ },
+ {
+  "id": "validation_0160",
+  "expression": "19 * 31 - 69",
+  "difficulty": "hard",
+  "answer": 520,
+  "pred": 585,
+  "correct": false,
+  "output": "FINAL: 585"
+ },
+ {
+  "id": "validation_0161",
+  "expression": "59 * 80 - 82",
+  "difficulty": "hard",
+  "answer": 4638,
+  "pred": 4320,
+  "correct": false,
+  "output": "FINAL: 4320"
+ },
+ {
+  "id": "validation_0162",
+  "expression": "(88 - 58) * 8",
+  "difficulty": "hard",
+  "answer": 240,
+  "pred": 384,
+  "correct": false,
+  "output": "FINAL: 384"
+ },
+ {
+  "id": "validation_0163",
+  "expression": "25 * 6",
+  "difficulty": "medium",
+  "answer": 150,
+  "pred": 150,
+  "correct": true,
+  "output": "FINAL: 150"
+ },
+ {
+  "id": "validation_0164",
+  "expression": "54 - 10",
+  "difficulty": "easy",
+  "answer": 44,
+  "pred": 44,
+  "correct": true,
+  "output": "FINAL: 44"
+ },
+ {
+  "id": "validation_0165",
+  "expression": "61 + 2 * 4",
+  "difficulty": "medium",
+  "answer": 69,
+  "pred": 65,
+  "correct": false,
+  "output": "FINAL: 65"
+ },
+ {
+  "id": "validation_0166",
+  "expression": "30 + 98",
+  "difficulty": "easy",
+  "answer": 128,
+  "pred": 128,
+  "correct": true,
+  "output": "FINAL: 128"
+ },
+ {
+  "id": "validation_0167",
+  "expression": "45 * 3",
+  "difficulty": "medium",
+  "answer": 135,
+  "pred": 135,
+  "correct": true,
+  "output": "FINAL: 135"
+ },
+ {
+  "id": "validation_0168",
+  "expression": "87 - 32",
+  "difficulty": "easy",
+  "answer": 55,
+  "pred": 55,
+  "correct": true,
+  "output": "FINAL: 55"
+ },
+ {
+  "id": "validation_0169",
+  "expression": "81 - 34",
+  "difficulty": "easy",
+  "answer": 47,
+  "pred": 47,
+  "correct": true,
+  "output": "FINAL: 47"
+ },
+ {
+  "id": "validation_0170",
+  "expression": "(62 - 13) * 7",
+  "difficulty": "hard",
+  "answer": 343,
+  "pred": 480,
+  "correct": false,
+  "output": "FINAL: 480"
+ },
+ {
+  "id": "validation_0171",
+  "expression": "58 + 67",
+  "difficulty": "easy",
+  "answer": 125,
+  "pred": 125,
+  "correct": true,
+  "output": "FINAL: 125"
+ },
+ {
+  "id": "validation_0172",
+  "expression": "34 * 7",
+  "difficulty": "medium",
+  "answer": 238,
+  "pred": 238,
+  "correct": true,
+  "output": "FINAL: 238"
+ },
+ {
+  "id": "validation_0173",
+  "expression": "15 + 56",
+  "difficulty": "easy",
+  "answer": 71,
+  "pred": 71,
+  "correct": true,
+  "output": "FINAL: 71"
+ },
+ {
+  "id": "validation_0174",
+  "expression": "11 + 4 * 9",
+  "difficulty": "medium",
+  "answer": 47,
+  "pred": 54,
+  "correct": false,
+  "output": "FINAL: 54"
+ },
+ {
+  "id": "validation_0175",
+  "expression": "91 * 7",
+  "difficulty": "medium",
+  "answer": 637,
+  "pred": 647,
+  "correct": false,
+  "output": "FINAL: 647"
+ },
+ {
+  "id": "validation_0176",
+  "expression": "52 + 2 * 7",
+  "difficulty": "medium",
+  "answer": 66,
+  "pred": null,
+  "correct": false,
+  "output": "FINAL: 52 + 2 * 7 = 56"
+ },
+ {
+  "id": "validation_0177",
+  "expression": "49 + 6 * 8",
+  "difficulty": "medium",
+  "answer": 97,
+  "pred": 59,
+  "correct": false,
+  "output": "FINAL: 59"
+ },
+ {
+  "id": "validation_0178",
+  "expression": "17 + 5 * 8",
+  "difficulty": "medium",
+  "answer": 57,
+  "pred": 49,
+  "correct": false,
+  "output": "FINAL: 49"
+ },
+ {
+  "id": "validation_0179",
+  "expression": "(25 - 19) * 6",
+  "difficulty": "hard",
+  "answer": 36,
+  "pred": 100,
+  "correct": false,
+  "output": "FINAL: 100"
+ },
+ {
+  "id": "validation_0180",
+  "expression": "73 - 28",
+  "difficulty": "easy",
+  "answer": 45,
+  "pred": 45,
+  "correct": true,
+  "output": "FINAL: 45"
+ },
+ {
+  "id": "validation_0181",
+  "expression": "65 - 41",
+  "difficulty": "easy",
+  "answer": 24,
+  "pred": 24,
+  "correct": true,
+  "output": "FINAL: 24"
+ },
+ {
+  "id": "validation_0182",
+  "expression": "61 - 18",
+  "difficulty": "easy",
+  "answer": 43,
+  "pred": 43,
+  "correct": true,
+  "output": "FINAL: 43"
+ },
+ {
+  "id": "validation_0183",
+  "expression": "57 + 4 * 8",
+  "difficulty": "medium",
+  "answer": 89,
+  "pred": 61,
+  "correct": false,
+  "output": "FINAL: 61"
+ },
+ {
+  "id": "validation_0184",
+  "expression": "43 + 78",
+  "difficulty": "easy",
+  "answer": 121,
+  "pred": 121,
+  "correct": true,
+  "output": "FINAL: 121"
+ },
+ {
+  "id": "validation_0185",
+  "expression": "48 - 16",
+  "difficulty": "easy",
+  "answer": 32,
+  "pred": 32,
+  "correct": true,
+  "output": "FINAL: 32"
+ },
+ {
+  "id": "validation_0186",
+  "expression": "(79 - 42) * 6",
+  "difficulty": "hard",
+  "answer": 222,
+  "pred": 1080,
+  "correct": false,
+  "output": "FINAL: 1080"
+ },
+ {
+  "id": "validation_0187",
+  "expression": "32 + 7 * 8",
+  "difficulty": "medium",
+  "answer": 88,
+  "pred": 50,
+  "correct": false,
+  "output": "FINAL: 50"
+ },
+ {
+  "id": "validation_0188",
+  "expression": "78 * 88 - 27",
+  "difficulty": "hard",
+  "answer": 6837,
+  "pred": 6992,
+  "correct": false,
+  "output": "FINAL: 6992"
+ },
+ {
+  "id": "validation_0189",
+  "expression": "76 - 73",
+  "difficulty": "easy",
+  "answer": 3,
+  "pred": 3,
+  "correct": true,
+  "output": "FINAL: 3"
+ },
+ {
+  "id": "validation_0190",
+  "expression": "17 * 5",
+  "difficulty": "medium",
+  "answer": 85,
+  "pred": 85,
+  "correct": true,
+  "output": "FINAL: 85"
+ },
+ {
+  "id": "validation_0191",
+  "expression": "56 * 9",
+  "difficulty": "medium",
+  "answer": 504,
+  "pred": 504,
+  "correct": true,
+  "output": "FINAL: 504"
+ },
+ {
+  "id": "validation_0192",
+  "expression": "10 + 33",
+  "difficulty": "easy",
+  "answer": 43,
+  "pred": 43,
+  "correct": true,
+  "output": "FINAL: 43"
+ },
+ {
+  "id": "validation_0193",
+  "expression": "(62 - 36) * 2",
+  "difficulty": "hard",
+  "answer": 52,
+  "pred": 90,
+  "correct": false,
+  "output": "FINAL: 90"
+ },
+ {
+  "id": "validation_0194",
+  "expression": "36 + 2 * 8",
+  "difficulty": "medium",
+  "answer": 52,
+  "pred": 54,
+  "correct": false,
+  "output": "FINAL: 54"
+ },
+ {
+  "id": "validation_0195",
+  "expression": "79 * 97 - 43",
+  "difficulty": "hard",
+  "answer": 7620,
+  "pred": 7201,
+  "correct": false,
+  "output": "FINAL: 7201"
+ },
+ {
+  "id": "validation_0196",
+  "expression": "(86 - 86) * 6",
+  "difficulty": "hard",
+  "answer": 0,
+  "pred": 0,
+  "correct": true,
+  "output": "FINAL: 0"
+ },
+ {
+  "id": "validation_0197",
+  "expression": "31 + 6 * 9",
+  "difficulty": "medium",
+  "answer": 85,
+  "pred": 65,
+  "correct": false,
+  "output": "FINAL: 65"
+ },
+ {
+  "id": "validation_0198",
+  "expression": "(66 - 30) * 7",
+  "difficulty": "hard",
+  "answer": 252,
+  "pred": 1020,
+  "correct": false,
+  "output": "FINAL: 1020"
+ },
+ {
+  "id": "validation_0199",
+  "expression": "37 * 3",
+  "difficulty": "medium",
+  "answer": 111,
+  "pred": 111,
+  "correct": true,
+  "output": "FINAL: 111"
+ },
+ {
+  "id": "validation_0200",
+  "expression": "75 - 67",
+  "difficulty": "easy",
+  "answer": 8,
+  "pred": 8,
+  "correct": true,
+  "output": "FINAL: 8"
+ },
+ {
+  "id": "validation_0201",
+  "expression": "(51 - 50) * 7",
+  "difficulty": "hard",
+  "answer": 7,
+  "pred": 0,
+  "correct": false,
+  "output": "FINAL: 0"
+ },
+ {
+  "id": "validation_0202",
+  "expression": "14 * 4",
+  "difficulty": "medium",
+  "answer": 56,
+  "pred": 56,
+  "correct": true,
+  "output": "FINAL: 56"
+ },
+ {
+  "id": "validation_0203",
+  "expression": "79 - 32",
+  "difficulty": "easy",
+  "answer": 47,
+  "pred": 47,
+  "correct": true,
+  "output": "FINAL: 47"
+ },
+ {
+  "id": "validation_0204",
+  "expression": "(52 - 25) * 7",
+  "difficulty": "hard",
+  "answer": 189,
+  "pred": 120,
+  "correct": false,
+  "output": "FINAL: 120"
+ },
+ {
+  "id": "validation_0205",
+  "expression": "81 * 3",
+  "difficulty": "medium",
+  "answer": 243,
+  "pred": 243,
+  "correct": true,
+  "output": "FINAL: 243"
+ },
+ {
+  "id": "validation_0206",
+  "expression": "69 - 50",
+  "difficulty": "easy",
+  "answer": 19,
+  "pred": 9,
+  "correct": false,
+  "output": "FINAL: 9"
+ },
+ {
+  "id": "validation_0207",
+  "expression": "(56 - 26) * 5",
+  "difficulty": "hard",
+  "answer": 150,
+  "pred": 100,
+  "correct": false,
+  "output": "FINAL: 100"
+ },
+ {
+  "id": "validation_0208",
+  "expression": "42 * 66 - 35",
+  "difficulty": "hard",
+  "answer": 2737,
+  "pred": 2820,
+  "correct": false,
+  "output": "FINAL: 2820"
+ },
+ {
+  "id": "validation_0209",
+  "expression": "18 * 25 - 60",
+  "difficulty": "hard",
+  "answer": 390,
+  "pred": 300,
+  "correct": false,
+  "output": "FINAL: 300"
+ },
+ {
+  "id": "validation_0210",
+  "expression": "64 - 44",
+  "difficulty": "easy",
+  "answer": 20,
+  "pred": 10,
+  "correct": false,
+  "output": "FINAL: 10"
+ },
+ {
+  "id": "validation_0211",
+  "expression": "48 * 64 - 67",
+  "difficulty": "hard",
+  "answer": 3005,
+  "pred": 308,
+  "correct": false,
+  "output": "FINAL: 308"
+ },
+ {
+  "id": "validation_0212",
+  "expression": "47 * 70 - 90",
+  "difficulty": "hard",
+  "answer": 3200,
+  "pred": 3430,
+  "correct": false,
+  "output": "FINAL: 3430"
+ },
+ {
+  "id": "validation_0213",
+  "expression": "61 - 31",
+  "difficulty": "easy",
+  "answer": 30,
+  "pred": 30,
+  "correct": true,
+  "output": "FINAL: 30"
+ },
+ {
+  "id": "validation_0214",
+  "expression": "59 - 54",
+  "difficulty": "easy",
+  "answer": 5,
+  "pred": 5,
+  "correct": true,
+  "output": "FINAL: 5"
+ },
+ {
+  "id": "validation_0215",
+  "expression": "(44 - 17) * 9",
+  "difficulty": "hard",
+  "answer": 243,
+  "pred": 524,
+  "correct": false,
+  "output": "FINAL: 524"
+ },
+ {
+  "id": "validation_0216",
+  "expression": "(38 - 23) * 6",
+  "difficulty": "hard",
+  "answer": 90,
+  "pred": 108,
+  "correct": false,
+  "output": "FINAL: 108"
+ },
+ {
+  "id": "validation_0217",
+  "expression": "(21 - 11) * 5",
+  "difficulty": "hard",
+  "answer": 50,
+  "pred": 40,
+  "correct": false,
+  "output": "FINAL: 40"
+ },
+ {
+  "id": "validation_0218",
+  "expression": "55 + 5 * 6",
+  "difficulty": "medium",
+  "answer": 85,
+  "pred": 65,
+  "correct": false,
+  "output": "FINAL: 65"
+ },
+ {
+  "id": "validation_0219",
+  "expression": "82 + 4 * 7",
+  "difficulty": "medium",
+  "answer": 110,
+  "pred": null,
+  "correct": false,
+  "output": "FINAL: 82 + 4 * 7 = 82 + 28 = 110"
+ },
+ {
+  "id": "validation_0220",
+  "expression": "29 - 15",
+  "difficulty": "easy",
+  "answer": 14,
+  "pred": 14,
+  "correct": true,
+  "output": "FINAL: 14"
+ },
+ {
+  "id": "validation_0221",
+  "expression": "28 * 76 - 76",
+  "difficulty": "hard",
+  "answer": 2052,
+  "pred": 2128,
+  "correct": false,
+  "output": "FINAL: 2128"
+ },
+ {
+  "id": "validation_0222",
+  "expression": "21 + 5 * 6",
+  "difficulty": "medium",
+  "answer": 51,
+  "pred": 31,
+  "correct": false,
+  "output": "FINAL: 31"
+ },
+ {
+  "id": "validation_0223",
+  "expression": "92 - 45",
+  "difficulty": "easy",
+  "answer": 47,
+  "pred": 47,
+  "correct": true,
+  "output": "FINAL: 47"
+ },
+ {
+  "id": "validation_0224",
+  "expression": "56 + 5 * 9",
+  "difficulty": "medium",
+  "answer": 101,
+  "pred": 71,
+  "correct": false,
+  "output": "FINAL: 71"
+ },
+ {
+  "id": "validation_0225",
+  "expression": "88 - 85",
+  "difficulty": "easy",
+  "answer": 3,
+  "pred": 3,
+  "correct": true,
+  "output": "FINAL: 3"
+ },
+ {
+  "id": "validation_0226",
+  "expression": "(79 - 39) * 6",
+  "difficulty": "hard",
+  "answer": 240,
+  "pred": 1080,
+  "correct": false,
+  "output": "FINAL: 1080"
+ },
+ {
+  "id": "validation_0227",
+  "expression": "17 * 74 - 81",
+  "difficulty": "hard",
+  "answer": 1177,
+  "pred": 1219,
+  "correct": false,
+  "output": "FINAL: 1219"
+ },
+ {
+  "id": "validation_0228",
+  "expression": "(53 - 13) * 9",
+  "difficulty": "hard",
+  "answer": 360,
+  "pred": 420,
+  "correct": false,
+  "output": "FINAL: 420"
+ },
+ {
+  "id": "validation_0229",
+  "expression": "96 - 91",
+  "difficulty": "easy",
+  "answer": 5,
+  "pred": 5,
+  "correct": true,
+  "output": "FINAL: 5"
+ },
+ {
+  "id": "validation_0230",
+  "expression": "12 + 58",
+  "difficulty": "easy",
+  "answer": 70,
+  "pred": 70,
+  "correct": true,
+  "output": "FINAL: 70"
+ },
+ {
+  "id": "validation_0231",
+  "expression": "(84 - 50) * 4",
+  "difficulty": "hard",
+  "answer": 136,
+  "pred": 1200,
+  "correct": false,
+  "output": "FINAL: 1200"
+ },
+ {
+  "id": "validation_0232",
+  "expression": "14 + 33",
+  "difficulty": "easy",
+  "answer": 47,
+  "pred": 47,
+  "correct": true,
+  "output": "FINAL: 47"
+ },
+ {
+  "id": "validation_0233",
+  "expression": "(81 - 45) * 9",
+  "difficulty": "hard",
+  "answer": 324,
+  "pred": 270,
+  "correct": false,
+  "output": "FINAL: 270"
+ },
+ {
+  "id": "validation_0234",
+  "expression": "15 * 15 - 63",
+  "difficulty": "hard",
+  "answer": 162,
+  "pred": 270,
+  "correct": false,
+  "output": "FINAL: 270"
+ },
+ {
+  "id": "validation_0235",
+  "expression": "26 * 86 - 69",
+  "difficulty": "hard",
+  "answer": 2167,
+  "pred": 2114,
+  "correct": false,
+  "output": "FINAL: 2114"
+ },
+ {
+  "id": "validation_0236",
+  "expression": "45 - 40",
+  "difficulty": "easy",
+  "answer": 5,
+  "pred": 5,
+  "correct": true,
+  "output": "FINAL: 5"
+ },
+ {
+  "id": "validation_0237",
+  "expression": "15 + 68",
+  "difficulty": "easy",
+  "answer": 83,
+  "pred": 83,
+  "correct": true,
+  "output": "FINAL: 83"
+ },
+ {
+  "id": "validation_0238",
+  "expression": "29 * 52 - 43",
+  "difficulty": "hard",
+  "answer": 1465,
+  "pred": 1399,
+  "correct": false,
+  "output": "FINAL: 1399"
+ },
+ {
+  "id": "validation_0239",
+  "expression": "26 * 4",
+  "difficulty": "medium",
+  "answer": 104,
+  "pred": 104,
+  "correct": true,
+  "output": "FINAL: 104"
+ },
+ {
+  "id": "validation_0240",
+  "expression": "27 + 65",
+  "difficulty": "easy",
+  "answer": 92,
+  "pred": 92,
+  "correct": true,
+  "output": "FINAL: 92"
+ },
+ {
+  "id": "validation_0241",
+  "expression": "(81 - 62) * 2",
+  "difficulty": "hard",
+  "answer": 38,
+  "pred": 108,
+  "correct": false,
+  "output": "FINAL: 108"
+ },
+ {
+  "id": "validation_0242",
+  "expression": "47 * 3",
+  "difficulty": "medium",
+  "answer": 141,
+  "pred": 141,
+  "correct": true,
+  "output": "FINAL: 141"
+ },
+ {
+  "id": "validation_0243",
+  "expression": "40 + 71",
+  "difficulty": "easy",
+  "answer": 111,
+  "pred": 111,
+  "correct": true,
+  "output": "FINAL: 111"
+ },
+ {
+  "id": "validation_0244",
+  "expression": "28 * 46 - 56",
+  "difficulty": "hard",
+  "answer": 1232,
+  "pred": 1284,
+  "correct": false,
+  "output": "FINAL: 1284"
+ },
+ {
+  "id": "validation_0245",
+  "expression": "26 + 81",
+  "difficulty": "easy",
+  "answer": 107,
+  "pred": 107,
+  "correct": true,
+  "output": "FINAL: 107"
+ },
+ {
+  "id": "validation_0246",
+  "expression": "65 - 49",
+  "difficulty": "easy",
+  "answer": 16,
+  "pred": null,
+  "correct": false,
+  "output": "FINAL: 65 - 49 = 16"
+ },
+ {
+  "id": "validation_0247",
+  "expression": "10 * 85 - 92",
+  "difficulty": "hard",
+  "answer": 758,
+  "pred": 760,
+  "correct": false,
+  "output": "FINAL: 760"
+ },
+ {
+  "id": "validation_0248",
+  "expression": "70 * 87 - 34",
+  "difficulty": "hard",
+  "answer": 6056,
+  "pred": 6190,
+  "correct": false,
+  "output": "FINAL: 6190"
+ },
+ {
+  "id": "validation_0249",
+  "expression": "(72 - 41) * 5",
+  "difficulty": "hard",
+  "answer": 155,
+  "pred": 1000,
+  "correct": false,
+  "output": "FINAL: 1000"
+ },
+ {
+  "id": "validation_0250",
+  "expression": "28 - 16",
+  "difficulty": "easy",
+  "answer": 12,
+  "pred": 12,
+  "correct": true,
+  "output": "FINAL: 12"
+ },
+ {
+  "id": "validation_0251",
+  "expression": "60 - 40",
+  "difficulty": "easy",
+  "answer": 20,
+  "pred": 20,
+  "correct": true,
+  "output": "FINAL: 20"
+ },
+ {
+  "id": "validation_0252",
+  "expression": "90 - 80",
+  "difficulty": "easy",
+  "answer": 10,
+  "pred": 10,
+  "correct": true,
+  "output": "FINAL: 10"
+ },
+ {
+  "id": "validation_0253",
+  "expression": "32 + 4 * 7",
+  "difficulty": "medium",
+  "answer": 60,
+  "pred": null,
+  "correct": false,
+  "output": "FINAL: 32 + 4 * 7 = 50"
+ },
+ {
+  "id": "validation_0254",
+  "expression": "24 - 17",
+  "difficulty": "easy",
+  "answer": 7,
+  "pred": 7,
+  "correct": true,
+  "output": "FINAL: 7"
+ },
+ {
+  "id": "validation_0255",
+  "expression": "17 - 10",
+  "difficulty": "easy",
+  "answer": 7,
+  "pred": 7,
+  "correct": true,
+  "output": "FINAL: 7"
+ },
+ {
+  "id": "validation_0256",
+  "expression": "36 * 8",
+  "difficulty": "medium",
+  "answer": 288,
+  "pred": 384,
+  "correct": false,
+  "output": "FINAL: 384"
+ },
+ {
+  "id": "validation_0257",
+  "expression": "29 + 49",
+  "difficulty": "easy",
+  "answer": 78,
+  "pred": 78,
+  "correct": true,
+  "output": "FINAL: 78"
+ },
+ {
+  "id": "validation_0258",
+  "expression": "49 + 96",
+  "difficulty": "easy",
+  "answer": 145,
+  "pred": 145,
+  "correct": true,
+  "output": "FINAL: 145"
+ },
+ {
+  "id": "validation_0259",
+  "expression": "(73 - 30) * 7",
+  "difficulty": "hard",
+  "answer": 301,
+  "pred": 1000,
+  "correct": false,
+  "output": "FINAL: 1000"
+ },
+ {
+  "id": "validation_0260",
+  "expression": "56 * 6",
+  "difficulty": "medium",
+  "answer": 336,
+  "pred": 336,
+  "correct": true,
+  "output": "FINAL: 336"
+ },
+ {
+  "id": "validation_0261",
+  "expression": "35 + 4 * 9",
+  "difficulty": "medium",
+  "answer": 71,
+  "pred": 59,
+  "correct": false,
+  "output": "FINAL: 59"
+ },
+ {
+  "id": "validation_0262",
+  "expression": "37 - 29",
+  "difficulty": "easy",
+  "answer": 8,
+  "pred": 8,
+  "correct": true,
+  "output": "FINAL: 8"
+ },
+ {
+  "id": "validation_0263",
+  "expression": "40 * 93 - 15",
+  "difficulty": "hard",
+  "answer": 3705,
+  "pred": 3770,
+  "correct": false,
+  "output": "FINAL: 3770"
+ },
+ {
+  "id": "validation_0264",
+  "expression": "83 + 3 * 9",
+  "difficulty": "medium",
+  "answer": 110,
+  "pred": null,
+  "correct": false,
+  "output": "FINAL: 83 + 3 * 9 = 89"
+ },
+ {
+  "id": "validation_0265",
+  "expression": "(41 - 19) * 5",
+  "difficulty": "hard",
+  "answer": 110,
+  "pred": 100,
+  "correct": false,
+  "output": "FINAL: 100"
+ },
+ {
+  "id": "validation_0266",
+  "expression": "27 * 7",
+  "difficulty": "medium",
+  "answer": 189,
+  "pred": 21,
+  "correct": false,
+  "output": "FINAL: 21"
+ },
+ {
+  "id": "validation_0267",
+  "expression": "84 - 61",
+  "difficulty": "easy",
+  "answer": 23,
+  "pred": 23,
+  "correct": true,
+  "output": "FINAL: 23"
+ },
+ {
+  "id": "validation_0268",
+  "expression": "27 * 71 - 58",
+  "difficulty": "hard",
+  "answer": 1859,
+  "pred": 1919,
+  "correct": false,
+  "output": "FINAL: 1919"
+ },
+ {
+  "id": "validation_0269",
+  "expression": "(68 - 15) * 5",
+  "difficulty": "hard",
+  "answer": 265,
+  "pred": 420,
+  "correct": false,
+  "output": "FINAL: 420"
+ },
+ {
+  "id": "validation_0270",
+  "expression": "29 + 56",
+  "difficulty": "easy",
+  "answer": 85,
+  "pred": 85,
+  "correct": true,
+  "output": "FINAL: 85"
+ },
+ {
+  "id": "validation_0271",
+  "expression": "31 + 86",
+  "difficulty": "easy",
+  "answer": 117,
+  "pred": 117,
+  "correct": true,
+  "output": "FINAL: 117"
+ },
+ {
+  "id": "validation_0272",
+  "expression": "(66 - 26) * 8",
+  "difficulty": "hard",
+  "answer": 320,
+  "pred": 384,
+  "correct": false,
+  "output": "FINAL: 384"
+ },
+ {
+  "id": "validation_0273",
+  "expression": "25 + 3 * 4",
+  "difficulty": "medium",
+  "answer": 37,
+  "pred": null,
+  "correct": false,
+  "output": "FINAL: 25 + 3 * 4 = 29"
+ },
+ {
+  "id": "validation_0274",
+  "expression": "11 + 88",
+  "difficulty": "easy",
+  "answer": 99,
+  "pred": 99,
+  "correct": true,
+  "output": "FINAL: 99"
+ },
+ {
+  "id": "validation_0275",
+  "expression": "53 + 3 * 4",
+  "difficulty": "medium",
+  "answer": 65,
+  "pred": 57,
+  "correct": false,
+  "output": "FINAL: 57"
+ },
+ {
+  "id": "validation_0276",
+  "expression": "10 * 4",
+  "difficulty": "medium",
+  "answer": 40,
+  "pred": 40,
+  "correct": true,
+  "output": "FINAL: 40"
+ },
+ {
+  "id": "validation_0277",
+  "expression": "(67 - 57) * 8",
+  "difficulty": "hard",
+  "answer": 80,
+  "pred": 0,
+  "correct": false,
+  "output": "FINAL: 0"
+ },
+ {
+  "id": "validation_0278",
+  "expression": "61 + 3 * 4",
+  "difficulty": "medium",
+  "answer": 73,
+  "pred": null,
+  "correct": false,
+  "output": "FINAL: 61 + 3 * 4 = 61 + 12 = 73"
+ },
+ {
+  "id": "validation_0279",
+  "expression": "59 * 72 - 55",
+  "difficulty": "hard",
+  "answer": 4193,
+  "pred": 3930,
+  "correct": false,
+  "output": "FINAL: 3930"
+ },
+ {
+  "id": "validation_0280",
+  "expression": "57 + 3 * 3",
+  "difficulty": "medium",
+  "answer": 66,
+  "pred": 60,
+  "correct": false,
+  "output": "FINAL: 60"
+ },
+ {
+  "id": "validation_0281",
+  "expression": "44 - 31",
+  "difficulty": "easy",
+  "answer": 13,
+  "pred": 13,
+  "correct": true,
+  "output": "FINAL: 13"
+ },
+ {
+  "id": "validation_0282",
+  "expression": "90 - 19",
+  "difficulty": "easy",
+  "answer": 71,
+  "pred": 71,
+  "correct": true,
+  "output": "FINAL: 71"
+ },
+ {
+  "id": "validation_0283",
+  "expression": "52 + 86",
+  "difficulty": "easy",
+  "answer": 138,
+  "pred": 138,
+  "correct": true,
+  "output": "FINAL: 138"
+ },
+ {
+  "id": "validation_0284",
+  "expression": "44 + 3 * 8",
+  "difficulty": "medium",
+  "answer": 68,
+  "pred": 52,
+  "correct": false,
+  "output": "FINAL: 52"
+ },
+ {
+  "id": "validation_0285",
+  "expression": "21 + 93",
+  "difficulty": "easy",
+  "answer": 114,
+  "pred": 114,
+  "correct": true,
+  "output": "FINAL: 114"
+ },
+ {
+  "id": "validation_0286",
+  "expression": "65 * 85 - 10",
+  "difficulty": "hard",
+  "answer": 5515,
+  "pred": 5250,
+  "correct": false,
+  "output": "FINAL: 5250"
+ },
+ {
+  "id": "validation_0287",
+  "expression": "42 * 4",
+  "difficulty": "medium",
+  "answer": 168,
+  "pred": 168,
+  "correct": true,
+  "output": "FINAL: 168"
+ },
+ {
+  "id": "validation_0288",
+  "expression": "83 * 2",
+  "difficulty": "medium",
+  "answer": 166,
+  "pred": 166,
+  "correct": true,
+  "output": "FINAL: 166"
+ },
+ {
+  "id": "validation_0289",
+  "expression": "16 * 6",
+  "difficulty": "medium",
+  "answer": 96,
+  "pred": 96,
+  "correct": true,
+  "output": "FINAL: 96"
+ },
+ {
+  "id": "validation_0290",
+  "expression": "87 + 4 * 5",
+  "difficulty": "medium",
+  "answer": 107,
+  "pred": 91,
+  "correct": false,
+  "output": "FINAL: 91"
+ },
+ {
+  "id": "validation_0291",
+  "expression": "36 * 4",
+  "difficulty": "medium",
+  "answer": 144,
+  "pred": 144,
+  "correct": true,
+  "output": "FINAL: 144"
+ },
+ {
+  "id": "validation_0292",
+  "expression": "73 - 61",
+  "difficulty": "easy",
+  "answer": 12,
+  "pred": 12,
+  "correct": true,
+  "output": "FINAL: 12"
+ },
+ {
+  "id": "validation_0293",
+  "expression": "53 * 2",
+  "difficulty": "medium",
+  "answer": 106,
+  "pred": 106,
+  "correct": true,
+  "output": "FINAL: 106"
+ },
+ {
+  "id": "validation_0294",
+  "expression": "11 + 35",
+  "difficulty": "easy",
+  "answer": 46,
+  "pred": 46,
+  "correct": true,
+  "output": "FINAL: 46"
+ },
+ {
+  "id": "validation_0295",
+  "expression": "94 * 2",
+  "difficulty": "medium",
+  "answer": 188,
+  "pred": 188,
+  "correct": true,
+  "output": "FINAL: 188"
+ },
+ {
+  "id": "validation_0296",
+  "expression": "58 - 13",
+  "difficulty": "easy",
+  "answer": 45,
+  "pred": 45,
+  "correct": true,
+  "output": "FINAL: 45"
+ },
+ {
+  "id": "validation_0297",
+  "expression": "83 - 65",
+  "difficulty": "easy",
+  "answer": 18,
+  "pred": 18,
+  "correct": true,
+  "output": "FINAL: 18"
+ },
+ {
+  "id": "validation_0298",
+  "expression": "72 * 6",
+  "difficulty": "medium",
+  "answer": 432,
+  "pred": 432,
+  "correct": true,
+  "output": "FINAL: 432"
+ },
+ {
+  "id": "validation_0299",
+  "expression": "69 + 75",
+  "difficulty": "easy",
+  "answer": 144,
+  "pred": 144,
+  "correct": true,
+  "output": "FINAL: 144"
+ }
+]

@@ -1,0 +1,130 @@
+{
+ "config": {
+  "run_name": "smoke",
+  "template": "C",
+  "lora_r": 8,
+  "lora_alpha": 16,
+  "lora_targets": [
+   "q_proj",
+   "v_proj"
+  ],
+  "lora_dropout": 0.0,
+  "init_adapter": null,
+  "group_size": 4,
+  "prompts_per_step": 8,
+  "max_completion_tokens": 64,
+  "temperature": 1.0,
+  "beta": 0.04,
+  "lr": 5e-05,
+  "weight_decay": 0.0,
+  "warmup_steps": 10,
+  "grad_clip": 1.0,
+  "epochs": 1,
+  "reward": "starter",
+  "difficulty_weights": null,
+  "micro_batch": 8,
+  "eval_every": 1000,
+  "max_steps": 5,
+  "seed": 0
+ },
+ "trainable_params": 540672,
+ "gpu": "NVIDIA GeForce RTX 4090 D",
+ "train_time_s": 8,
+ "val_before": {
+  "template": "C",
+  "overall": 0.39,
+  "format": 0.6766666666666666,
+  "seconds": 5.5,
+  "easy": 0.65,
+  "medium": 0.28,
+  "hard": 0.24
+ },
+ "val_after": {
+  "template": "C",
+  "overall": 0.39666666666666667,
+  "format": 0.7366666666666667,
+  "seconds": 3.8,
+  "easy": 0.7,
+  "medium": 0.34,
+  "hard": 0.15
+ },
+ "val_log": [
+  {
+   "step": 0,
+   "template": "C",
+   "overall": 0.39,
+   "format": 0.6766666666666666,
+   "seconds": 5.5,
+   "easy": 0.65,
+   "medium": 0.28,
+   "hard": 0.24
+  },
+  {
+   "step": 5,
+   "template": "C",
+   "overall": 0.39666666666666667,
+   "format": 0.7366666666666667,
+   "seconds": 3.8,
+   "easy": 0.7,
+   "medium": 0.34,
+   "hard": 0.15
+  }
+ ],
+ "train_log": [
+  {
+   "step": 1,
+   "reward": 0.265625,
+   "acc": 0.21875,
+   "kl": 0.0,
+   "len": 13.03125,
+   "truncated": 0.0,
+   "zero_adv_groups": 0.125,
+   "lr": 9.045084971874738e-06,
+   "time": 2.1
+  },
+  {
+   "step": 2,
+   "reward": 0.27812498807907104,
+   "acc": 0.25,
+   "kl": 0.0008406258712057024,
+   "len": 10.59375,
+   "truncated": 0.0,
+   "zero_adv_groups": 0.375,
+   "lr": 9.817627457812107e-06,
+   "time": 3.8
+  },
+  {
+   "step": 3,
+   "reward": 0.21562498807907104,
+   "acc": 0.1875,
+   "kl": 0.0018780382779368665,
+   "len": 8.9375,
+   "truncated": 0.0,
+   "zero_adv_groups": 0.25,
+   "lr": 6.909830056250527e-06,
+   "time": 5.2
+  },
+  {
+   "step": 4,
+   "reward": 0.3656249940395355,
+   "acc": 0.34375,
+   "kl": 0.0014089757860347163,
+   "len": 10.15625,
+   "truncated": 0.0,
+   "zero_adv_groups": 0.125,
+   "lr": 2.3872875703131583e-06,
+   "time": 6.9
+  },
+  {
+   "step": 5,
+   "reward": 0.17812499403953552,
+   "acc": 0.15625,
+   "kl": 0.0004610687028616667,
+   "len": 11.6875,
+   "truncated": 0.0,
+   "zero_adv_groups": 0.5,
+   "lr": 0.0,
+   "time": 8.4
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+SFT CONFIG: {"template": "C", "samples_per_q": 8, "sample_temperature": 0.7, "sample_max_tokens": 128, "gen_batch": 48, "keep_per_q": 2, "lora_r": 8, "lora_alpha": 16, "lora_targets": ["q_proj", "v_proj"], "lr": 0.0002, "epochs": 2, "batch_size": 16, "warmup_steps": 10, "limit_q": null, "seed": 0}
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  12%|█▏        | 35/290 [00:00<00:00, 345.40it/s]Loading weights:  24%|██▍       | 70/290 [00:00<00:00, 232.10it/s]Loading weights:  34%|███▍      | 99/290 [00:00<00:00, 252.70it/s]Loading weights:  47%|████▋     | 137/290 [00:00<00:00, 295.30it/s]Loading weights:  59%|█████▉    | 171/290 [00:00<00:00, 309.77it/s]Loading weights:  71%|███████▏  | 207/290 [00:00<00:00, 325.08it/s]Loading weights:  87%|████████▋ | 251/290 [00:00<00:00, 358.77it/s]Loading weights:  99%|█████████▉| 288/290 [00:00<00:00, 361.24it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 325.24it/s]
+  sampled 6/1800  kept 4  (2s)
+  sampled 156/1800  kept 125  (23s)
+  sampled 306/1800  kept 244  (48s)
+  sampled 456/1800  kept 366  (73s)
+  sampled 606/1800  kept 484  (96s)
+  sampled 756/1800  kept 597  (119s)
+  sampled 906/1800  kept 708  (143s)
+  sampled 1056/1800  kept 821  (166s)
+  sampled 1206/1800  kept 944  (190s)
+  sampled 1356/1800  kept 1047  (215s)
+  sampled 1506/1800  kept 1167  (238s)
+  sampled 1656/1800  kept 1284  (260s)
+rejection sampling: 1403 examples, coverage (≥1 correct) {"easy": 0.9316666666666666, "medium": 0.54, "hard": 0.6333333333333333}, 283s
+   [easy] 66 - 41  ->  FINAL: 25
+   [easy] 69 + 92  ->  FINAL: 161
+   [medium] 47 * 4  ->  FINAL: 188
+   [medium] 50 * 2  ->  FINAL: 100
+   [hard] 33 * 50 - 83  ->  33 * 50 = 1650 ⏎ 1650 - 83 = 1567 ⏎ FINAL: 1567
+   [hard] (59 - 58) * 5  ->  FINAL: 5
+SFT trainable params: 540,672
+Traceback (most recent call last):
+  File "/root/autodl-tmp/p2/run_job.py", line 11, in <module>
+    exec(compile(open(s).read(), s, "exec"), g)
+  File "sft_rft.py", line 117, in <module>
+    logits = sft_model(input_ids=ids, attention_mask=att).logits.float()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1.55 GiB. GPU 0 has a total capacity of 23.52 GiB of which 973.12 MiB is free. Process 4365 has 7.68 GiB memory in use. Process 4369 has 7.70 GiB memory in use. Including non-PyTorch memory, this process has 7.17 GiB memory in use. Of the allocated memory 6.50 GiB is allocated by PyTorch, and 261.84 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

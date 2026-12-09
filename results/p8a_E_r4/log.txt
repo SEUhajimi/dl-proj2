@@ -1,0 +1,72 @@
+SFT CONFIG: {"template": "E", "samples_per_q": 16, "sample_temperature": 0.7, "sample_max_tokens": 128, "gen_batch": 96, "keep_per_q": 2, "prefer_steps": true, "rank": "canonical", "repeat": {"hard": 2}, "sft_data": null, "lora_rank_pattern": null, "lora_alpha_pattern": null, "sample_adapter": "/root/autodl-tmp/p2/runs/p7a_grpo_p6d/adapter_best", "lora_r": 1, "lora_alpha": 8, "lora_targets": ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"], "lr": 0.0002, "epochs": 4, "batch_size": 8, "warmup_steps": 10, "limit_q": null, "seed": 0}
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  20%|█▉        | 57/290 [00:00<00:00, 356.35it/s]Loading weights:  32%|███▏      | 93/290 [00:00<00:00, 243.38it/s]Loading weights:  42%|████▏     | 123/290 [00:00<00:00, 258.98it/s]Loading weights:  52%|█████▏    | 151/290 [00:00<00:00, 257.60it/s]Loading weights:  61%|██████▏   | 178/290 [00:00<00:00, 200.48it/s]Loading weights:  70%|███████   | 204/290 [00:00<00:00, 213.99it/s]Loading weights:  78%|███████▊  | 227/290 [00:00<00:00, 217.71it/s]Loading weights:  86%|████████▌ | 250/290 [00:01<00:00, 210.40it/s]Loading weights:  94%|█████████▍| 272/290 [00:01<00:00, 178.38it/s]Loading weights: 100%|██████████| 290/290 [00:01<00:00, 226.31it/s]
+sampling with adapter /root/autodl-tmp/p2/runs/p7a_grpo_p6d/adapter_best
+  sampled 6/1800  kept 11  (5s)
+  sampled 156/1800  kept 305  (79s)
+  sampled 306/1800  kept 598  (165s)
+  sampled 456/1800  kept 887  (247s)
+  sampled 606/1800  kept 1181  (334s)
+  sampled 756/1800  kept 1475  (417s)
+  sampled 906/1800  kept 1769  (498s)
+  sampled 1056/1800  kept 2062  (586s)
+  sampled 1206/1800  kept 2356  (669s)
+  sampled 1356/1800  kept 2647  (760s)
+  sampled 1506/1800  kept 2938  (838s)
+  sampled 1656/1800  kept 3233  (923s)
+rejection sampling: 3513 examples, coverage (≥1 correct) {"easy": 1.0, "medium": 1.0, "hard": 0.995}, 1023s
+   [easy] 66 - 41  ->  66 - 41 = 25 ⏎ FINAL: 25
+   [easy] 66 - 41  ->  66 - 41 = 25 ⏎  ⏎ FINAL: 25
+   [medium] 54 + 5 * 9  ->  54 + 5 * 9 = 54 + (5 * 9) = 54 + 45 = 99 ⏎ FINAL: 99
+   [medium] 54 + 5 * 9  ->  54 + 5 * 9 = 54 + 45 = 99 ⏎ FINAL: 99
+   [hard] 33 * 50 - 83  ->  33 * 50 - 83 = 33 * 50 - 83 = 1650 - 83 = 1567 ⏎ FINAL: 1567
+   [hard] 76 * 92 - 36  ->  76 * 92 = 76 * 90 + 76 * 2 = 6840 + 152 = 6992 ⏎ 6992 - 36 = 6956 ⏎ FINAL: 6956
+SFT trainable params: 549,888
+SFT examples after reweighting: 4637
+  sft step 1/2320 loss 0.2287
+  sft step 50/2320 loss 0.0242
+  sft step 100/2320 loss 0.0340
+  sft step 150/2320 loss 0.0266
+  sft step 200/2320 loss 0.0514
+  sft step 250/2320 loss 0.0620
+  sft step 300/2320 loss 0.0697
+  sft step 350/2320 loss 0.0437
+  sft step 400/2320 loss 0.0449
+  sft step 450/2320 loss 0.0388
+  sft step 500/2320 loss 0.0417
+  sft step 550/2320 loss 0.0299
+  sft step 600/2320 loss 0.0401
+  sft step 650/2320 loss 0.0371
+  sft step 700/2320 loss 0.0241
+  sft step 750/2320 loss 0.0310
+  sft step 800/2320 loss 0.0375
+  sft step 850/2320 loss 0.0233
+  sft step 900/2320 loss 0.0277
+  sft step 950/2320 loss 0.0205
+  sft step 1000/2320 loss 0.0294
+  sft step 1050/2320 loss 0.0288
+  sft step 1100/2320 loss 0.0494
+  sft step 1150/2320 loss 0.0274
+  sft step 1200/2320 loss 0.0308
+  sft step 1250/2320 loss 0.0315
+  sft step 1300/2320 loss 0.0217
+  sft step 1350/2320 loss 0.0211
+  sft step 1400/2320 loss 0.0441
+  sft step 1450/2320 loss 0.0203
+  sft step 1500/2320 loss 0.0315
+  sft step 1550/2320 loss 0.0344
+  sft step 1600/2320 loss 0.0230
+  sft step 1650/2320 loss 0.0358
+  sft step 1700/2320 loss 0.0216
+  sft step 1750/2320 loss 0.0309
+  sft step 1800/2320 loss 0.0183
+  sft step 1850/2320 loss 0.0236
+  sft step 1900/2320 loss 0.0233
+  sft step 1950/2320 loss 0.0252
+  sft step 2000/2320 loss 0.0228
+  sft step 2050/2320 loss 0.0307
+  sft step 2100/2320 loss 0.0331
+  sft step 2150/2320 loss 0.0227
+  sft step 2200/2320 loss 0.0224
+  sft step 2250/2320 loss 0.0212
+  sft step 2300/2320 loss 0.0215
+[SFT-only] template=E  overall=0.987  easy=0.990  medium=1.000  hard=0.970  format=1.000  (13.3s)

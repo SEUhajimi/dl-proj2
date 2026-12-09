@@ -1,0 +1,37 @@
+SFT CONFIG: {"template": "D", "samples_per_q": 16, "sample_temperature": 0.7, "sample_max_tokens": 128, "gen_batch": 96, "keep_per_q": 2, "prefer_steps": true, "lora_r": 8, "lora_alpha": 16, "lora_targets": ["q_proj", "v_proj"], "lr": 0.0002, "epochs": 2, "batch_size": 16, "warmup_steps": 10, "limit_q": null, "seed": 0}
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  18%|█▊        | 52/290 [00:00<00:00, 517.74it/s]Loading weights:  36%|███▌      | 104/290 [00:00<00:00, 341.38it/s]Loading weights:  49%|████▉     | 142/290 [00:00<00:00, 347.54it/s]Loading weights:  62%|██████▏   | 179/290 [00:00<00:00, 336.75it/s]Loading weights:  75%|███████▍  | 217/290 [00:00<00:00, 342.81it/s]Loading weights:  87%|████████▋ | 253/290 [00:00<00:00, 286.35it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 327.62it/s]
+  sampled 6/1800  kept 2  (3s)
+  sampled 156/1800  kept 147  (44s)
+  sampled 306/1800  kept 287  (87s)
+  sampled 456/1800  kept 429  (132s)
+  sampled 606/1800  kept 571  (176s)
+  sampled 756/1800  kept 700  (220s)
+  sampled 906/1800  kept 835  (267s)
+  sampled 1056/1800  kept 981  (314s)
+  sampled 1206/1800  kept 1109  (351s)
+  sampled 1356/1800  kept 1239  (392s)
+  sampled 1506/1800  kept 1379  (429s)
+  sampled 1656/1800  kept 1528  (464s)
+rejection sampling: 1655 examples, coverage (≥1 correct) {"easy": 0.7833333333333333, "medium": 0.7383333333333333, "hard": 0.6866666666666666}, 506s
+   [easy] 69 + 92  ->  FINAL: 161
+   [easy] 81 - 80  ->  FINAL: 1
+   [medium] 54 + 5 * 9  ->  54 + 5 * 9 = 54 + 45 = 99 ⏎ FINAL: 99
+   [medium] 47 * 4  ->  FINAL: 188
+   [hard] (59 - 58) * 5  ->  59 - 58 = 1 ⏎ 1 * 5 = 5 ⏎ FINAL: 5
+   [hard] (59 - 58) * 5  ->  FINAL: 5
+SFT trainable params: 540,672
+  sft step 1/208 loss 0.1263
+Traceback (most recent call last):
+  File "/root/autodl-tmp/p2/run_job.py", line 11, in <module>
+    exec(compile(open(s).read(), s, "exec"), g)
+  File "sft_rft.py", line 124, in <module>
+    scaler.scale(loss).backward(); scaler.unscale_(opt)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/_tensor.py", line 647, in backward
+    torch.autograd.backward(
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/autograd/__init__.py", line 354, in backward
+    _engine_run_backward(
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/autograd/graph.py", line 829, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 2.68 GiB. GPU 0 has a total capacity of 23.52 GiB of which 1.60 GiB is free. Including non-PyTorch memory, this process has 21.91 GiB memory in use. Of the allocated memory 15.92 GiB is allocated by PyTorch, and 5.57 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
